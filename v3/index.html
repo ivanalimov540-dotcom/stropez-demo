@@ -1095,7 +1095,7 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
   <a class="hdr__logo" href="#top" aria-label="St.&nbsp;Tropez, в начало страницы">
     <span class="wm"><img src="../img/mark-light.png" width="288" height="288" alt="">St.&nbsp;Tropez</span>
   </a>
-  <nav class="hdr__nav" aria-label="Разделы страницы"><a href="#seichas">Сейчас</a><a href="#restoran">Кухня</a><a href="#bassein">Бассейн</a><a href="#karaoke">Караоке</a><a href="#bankety">Банкеты</a><a href="#detyam">Кидс клаб</a><a href="#kontakty">Контакты</a></nav>
+  <nav class="hdr__nav" aria-label="Разделы страницы"><a href="#seichas">Сейчас</a><a href="#menu">Меню</a><a href="#bassein">Бассейн</a><a href="#karaoke">Караоке</a><a href="#bankety">Банкеты</a><a href="#detyam">Кидс клаб</a><a href="#kontakty">Контакты</a></nav>
   <div class="season" role="group" aria-label="Сезон на сайте">
     <button type="button" data-set="winter" aria-pressed="true">Зима</button>
     <button type="button" data-set="summer" aria-pressed="false">Лето</button>
@@ -1110,7 +1110,7 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
     <span class="wm"><img src="../img/mark-light.png" width="288" height="288" alt="">St.&nbsp;Tropez</span>
     <button class="mnav__close" type="button" aria-label="Закрыть меню"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
   </div>
-  <ul><li><a href="#seichas">Сейчас</a></li><li><a href="#restoran">Кухня</a></li><li><a href="#bassein">Бассейн</a></li><li><a href="#karaoke">Караоке</a></li><li><a href="#bankety">Банкеты</a></li><li><a href="#detyam">Кидс клаб</a></li><li><a href="#kontakty">Контакты</a></li></ul>
+  <ul><li><a href="#seichas">Сейчас</a></li><li><a href="#menu">Меню</a></li><li><a href="#bassein">Бассейн</a></li><li><a href="#karaoke">Караоке</a></li><li><a href="#bankety">Банкеты</a></li><li><a href="#detyam">Кидс клаб</a></li><li><a href="#kontakty">Контакты</a></li></ul>
   <div class="mnav__foot">
     <a href="tel:+79064283656">+7&nbsp;(906)&nbsp;428-36-56</a>
     <a href="tel:+79281664252">+7&nbsp;(928)&nbsp;166-42-52</a>
@@ -1169,8 +1169,8 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
         <a class="promo" href="#bassein" data-when="summer"><b><span class="nb">Взрослый&nbsp;— от&nbsp;2&nbsp;500&nbsp;<span class="rub">₽</span>,</span> <span class="nb">детский&nbsp;— от&nbsp;1&nbsp;250&nbsp;<span class="rub">₽</span></span></b><span>В&nbsp;тариф входит полотенце, раздевалка и&nbsp;шезлонг</span></a>
         <p class="hero__rating"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><span>4,9 на&nbsp;Яндекс Картах, 811&nbsp;отзывов</span></p>
         <div class="hero__cta" id="heroCta">
+          <a class="btn hero__m" href="#menu">Меню</a>
           <a class="btn" href="#bron" data-book="table" data-when="winter">Забронировать стол</a>
-          <a class="link" href="#menu" data-when="winter"><span>Посмотреть меню</span></a>
           <a class="btn" href="#bron" data-book="lounger" data-when="summer">Забронировать шезлонг</a>
           <a class="link" href="#bron" data-book="table" data-when="summer" aria-label="Забронировать стол">или&nbsp;<span>стол</span></a>
         </div>
@@ -1189,7 +1189,6 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
       <li><b>Бассейн</b> ежедневно с&nbsp;11:00 до&nbsp;20:00</li>
       <li><b>Ресторан</b> до&nbsp;00:00</li>
     </ul>
-    <a class="link hero__menu" href="#menu" data-when="winter">Посмотреть меню</a>
     <a class="link hero__menu" href="#bron" data-book="table" data-when="summer">Забронировать стол</a>
   </div>
  </div>
@@ -1243,27 +1242,9 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
     <div class="wrap"><h2 class="frame__line" id="seaH">Кухня. <br class="br-d">Всё живое</h2></div>
   </figure>
 
-  <details class="fold "><summary><span>О кухне</span></summary><div class="fold__in"><div class="wrap g about">
-    <div class="about__body">
-      <p class="about__say">Камчатский краб, устрицы, гребешки, морские ежи, омары.</p>
-      <p class="soft about__text">Кухня открытая, с&nbsp;2018 года ею руководит <span class="nb">бренд-шеф</span> Юрий Луценко. В&nbsp;меню французские, итальянские и&nbsp;испанские блюда.</p>
-      <p class="about__cta"><a class="btn" href="#bron" data-book="table">Заказать стол к&nbsp;аквариуму</a></p>
-    </div>
-    <figure class="about__pic"><div class="pic"><img src="../img/hall.jpg" width="1100" height="1378" alt="Зал ресторана: длинный стол под белой скатертью, синие бокалы, полки с моделью парусника" loading="lazy" decoding="async"></div><figcaption>Зал ресторана</figcaption></figure>
-  </div></div></details>
+  
 
-  <details class="fold "><summary><span>Что в аквариуме</span></summary><div class="fold__in"><div class="wrap g aqua">
-    <div class="aqua__text">
-      <h3 class="h3">Что есть сегодня</h3>
-      <p class="soft">Список меняется. Виды и&nbsp;цены на&nbsp;сегодня скажет официант.</p>
-      <p class="deal"><b>Устрицы на&nbsp;100&nbsp;₽ дешевле</b>С&nbsp;понедельника по&nbsp;четверг, весь день. Скидка на&nbsp;меню RAW и&nbsp;морепродукты из&nbsp;аквариума.</p>
-    </div>
-    <div class="aqua__pics">
-      <figure><div class="pic"><img src="../img/aqua-crab.jpg" width="560" height="700" alt="Камчатский краб в руках повара" loading="lazy" decoding="async"></div><figcaption>Камчатский краб</figcaption></figure>
-      <figure><div class="pic"><img src="../img/aqua-oyster.jpg" width="560" height="700" alt="Устрицу вскрывают ножом над блюдом со льдом" loading="lazy" decoding="async"></div><figcaption>Устрицы</figcaption></figure>
-      <figure><div class="pic"><img src="../img/aqua-urchin.jpg" width="560" height="700" alt="Морские ежи на голубом льду" loading="lazy" decoding="async"></div><figcaption>Морские ежи</figcaption></figure>
-    </div>
-  </div></div></details>
+  
 </section><section class="menu night" id="menu" aria-labelledby="menuH">
   <details class="fold "><summary><span>Открыть меню</span></summary><div class="fold__in"><div class="wrap g">
     <div class="menu__side">
@@ -1428,6 +1409,24 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
       <ul class="allmenu__list" aria-label="Разделы меню">
         <li><a href="#" data-stub="Это макет: здесь откроется раздел «Кухня»">Кухня</a></li><li><a href="#" data-stub="Это макет: здесь откроется раздел «Сезонное предложение»">Сезонное предложение</a></li><li><a href="#" data-stub="Это макет: здесь откроется раздел «Бар»">Бар</a></li><li><a href="#" data-stub="Это макет: здесь откроется раздел «Винная карта»">Винная карта</a></li><li><a href="#" data-stub="Это макет: здесь откроется раздел «Детское меню»">Детское меню</a></li><li><a href="#" data-stub="Это макет: здесь откроется раздел «Банкетное меню»">Банкетное меню</a></li><li><a href="#" data-stub="Это макет: здесь откроется раздел «Фуршет»">Фуршет</a></li>
       </ul>
+    </div>
+  </div><div class="wrap g about">
+    <div class="about__body">
+      <p class="about__say">Камчатский краб, устрицы, гребешки, морские ежи, омары.</p>
+      <p class="soft about__text">Кухня открытая, с&nbsp;2018 года ею руководит <span class="nb">бренд-шеф</span> Юрий Луценко. В&nbsp;меню французские, итальянские и&nbsp;испанские блюда.</p>
+      <p class="about__cta"><a class="btn" href="#bron" data-book="table">Заказать стол к&nbsp;аквариуму</a></p>
+    </div>
+    <figure class="about__pic"><div class="pic"><img src="../img/hall.jpg" width="1100" height="1378" alt="Зал ресторана: длинный стол под белой скатертью, синие бокалы, полки с моделью парусника" loading="lazy" decoding="async"></div><figcaption>Зал ресторана</figcaption></figure>
+  </div><div class="wrap g aqua">
+    <div class="aqua__text">
+      <h3 class="h3">Что есть сегодня</h3>
+      <p class="soft">Список меняется. Виды и&nbsp;цены на&nbsp;сегодня скажет официант.</p>
+      <p class="deal"><b>Устрицы на&nbsp;100&nbsp;₽ дешевле</b>С&nbsp;понедельника по&nbsp;четверг, весь день. Скидка на&nbsp;меню RAW и&nbsp;морепродукты из&nbsp;аквариума.</p>
+    </div>
+    <div class="aqua__pics">
+      <figure><div class="pic"><img src="../img/aqua-crab.jpg" width="560" height="700" alt="Камчатский краб в руках повара" loading="lazy" decoding="async"></div><figcaption>Камчатский краб</figcaption></figure>
+      <figure><div class="pic"><img src="../img/aqua-oyster.jpg" width="560" height="700" alt="Устрицу вскрывают ножом над блюдом со льдом" loading="lazy" decoding="async"></div><figcaption>Устрицы</figcaption></figure>
+      <figure><div class="pic"><img src="../img/aqua-urchin.jpg" width="560" height="700" alt="Морские ежи на голубом льду" loading="lazy" decoding="async"></div><figcaption>Морские ежи</figcaption></figure>
     </div>
   </div></div></details>
 </section><section class="pool" id="bassein" aria-labelledby="poolH">
@@ -2371,6 +2370,9 @@ html.ral,html.ral[data-font],html.ral .sheet{--serif:'Raleway',sans-serif;--sans
 html.ral body{font-variant-numeric:lining-nums}
 a:has(>.wm){text-decoration:none}
 html:not(.past-hero) #salFab{visibility:hidden}
+.hero .hero__cta{display:flex!important;flex-wrap:wrap;align-items:center;gap:12px}
+.hero .hero__m{display:inline-flex!important;background:transparent;color:#f4ecdc;border:1px solid rgba(244,236,220,.55)}
+@media(min-width:900px){.hero .hero__cta a[data-book]{display:none!important}}
 .wm{display:flex;align-items:center;gap:10px;font:400 21px/1 var(--serif);white-space:nowrap}
 .wm img{width:38px;height:38px}
 .hero__sub,.hero__rating,.hero .promo,.hero .facts,.hero__end,.menu__lead,.pool__grid>.pool__text>.soft,.kara__body>p:not(.kara__star):not(:has(.btn,a)){display:none!important}
