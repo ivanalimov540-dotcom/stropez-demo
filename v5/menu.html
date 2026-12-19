@@ -159,17 +159,17 @@ figcaption{margin-top:8px;font-size:14px;line-height:1.4;color:var(--muted)}
 .hdr__burger{appearance:none;border:0;background:transparent;width:44px;height:44px;flex:none;margin-right:-10px;display:grid;place-items:center;cursor:pointer;color:inherit}
 .hdr__burger .ic{width:26px;height:26px}
 
-.mnav{--accent-text:#efc983;position:fixed;inset:0;z-index:80;background:#070d23;color:#f4ecdc;padding:16px 20px 32px;display:flex;flex-direction:column;overflow:auto}
-.mnav[hidden]{display:none}
-.mnav__top{display:flex;justify-content:space-between;align-items:center;height:44px}
-.mnav__top img{height:30px;width:auto}
-.mnav__close{appearance:none;border:0;background:transparent;color:inherit;width:44px;height:44px;margin-right:-10px;display:grid;place-items:center;cursor:pointer}
-.mnav__close .ic{width:26px;height:26px}
-.mnav ul{margin-top:24px}
-.mnav li a{display:block;padding:8px 0;font:var(--w-l) calc(32px*var(--k))/1.15 var(--serif);text-decoration:none}
-.mnav__foot{margin-top:auto;padding-top:24px;display:grid;gap:0;color:#a9b3ce;font-size:16px}
-.mnav__foot a{color:#f4ecdc;text-decoration:none;font-size:20px;padding:8px 0;justify-self:start}
-.mnav__foot span{padding-top:8px}
+.mtabs{--accent-text:#efc983;position:fixed;inset:0;z-index:80;background:#070d23;color:#f4ecdc;padding:16px 20px 32px;display:flex;flex-direction:column;overflow:auto}
+.mtabs[hidden]{display:none}
+.mtabs__top{display:flex;justify-content:space-between;align-items:center;height:44px}
+.mtabs__top img{height:30px;width:auto}
+.mtabs__close{appearance:none;border:0;background:transparent;color:inherit;width:44px;height:44px;margin-right:-10px;display:grid;place-items:center;cursor:pointer}
+.mtabs__close .ic{width:26px;height:26px}
+.mtabs ul{margin-top:24px}
+.mtabs li a{display:block;padding:8px 0;font:var(--w-l) calc(32px*var(--k))/1.15 var(--serif);text-decoration:none}
+.mtabs__foot{margin-top:auto;padding-top:24px;display:grid;gap:0;color:#a9b3ce;font-size:16px}
+.mtabs__foot a{color:#f4ecdc;text-decoration:none;font-size:20px;padding:8px 0;justify-self:start}
+.mtabs__foot span{padding-top:8px}
 
 /* ───────── Первый экран ───────── */
 .hero{--hero-h:calc(100vh - var(--mock-h));position:relative;margin-top:calc(-1*var(--hdr-h))}
@@ -543,7 +543,7 @@ html.fly[data-season="summer"] .pool__grid{margin-top:0}
 .bar--flow{margin:-84px 10px 24px}
 .rail{display:none}
 
-.h2,.h3,.mnav li a,.hero h1,.promo b,.frame__line,.form__sum,.pool__text .pool__q,.about__say,.afisha b,.kara__star,.halls h4,.ny__price,.mk li b,.rev__num,.quote--lead p,.cont__addr,.cont__tels a,.fin__say,.fin__tel{font-variant-numeric:lining-nums;font-synthesis:none}
+.h2,.h3,.mtabs li a,.hero h1,.promo b,.frame__line,.form__sum,.pool__text .pool__q,.about__say,.afisha b,.kara__star,.halls h4,.ny__price,.mk li b,.rev__num,.quote--lead p,.cont__addr,.cont__tels a,.fin__say,.fin__tel{font-variant-numeric:lining-nums;font-synthesis:none}
 
 /* лист в две колонки; расшифровка значков встаёт в низ более короткой колонки, как на печатном листе */
 @media (min-width:700px){
@@ -1095,150 +1095,26 @@ body{background:#0b1330}
 #menu{padding-block:24px 56px}
 #menu .sheet{grid-column:1/-1;width:100%;max-width:1100px;justify-self:center;margin:0 auto}
 </style>
+<style>
+html{scroll-behavior:smooth}
+.mparts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:8px 16px 28px}
+.mpages{max-width:1100px;margin:0 auto;padding:24px 16px;scroll-margin-top:12px;color:#f4ecdc}
+.mpages h2{margin:0 0 20px;text-align:center}
+.mpages__g{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-start}
+.mpages__g a{flex:1 1 320px;max-width:540px;display:block;background:#fff;border-radius:6px;overflow:hidden}
+.mpages__g img{display:block;width:100%;height:auto}
+.mhint{text-align:center;color:rgba(244,236,220,.7);padding:0 16px 32px;margin:0}
+</style>
 <header class="mtop"><a href="index.html" class="back"><img src="../img/logo-h-light.png" alt="St.&nbsp;Tropez"></a><a class="btn btn--ghost night back" href="index.html#menu">На главную</a></header>
-<main><section class="menu night" id="menu" aria-label="Всё меню"><div class="wrap g">
-<article class="sheet" aria-labelledby="sheetH">
-      <header class="sheet__head">
-        <h3 class="sheet__title" id="sheetH">Кухня</h3>
-        <img class="sheet__logo" src="../img/logo-ink.png" width="720" height="172" alt="St.&nbsp;Tropez pool cafe" loading="lazy" decoding="async">
-        <p class="sheet__sub">Из&nbsp;нашего меню</p>
-      </header>
-
-      <div class="sheet__cols">
-        <div class="sheet__col">
-        <section class="msec">
-          <h4 class="msec__h"><span>Холодные закуски</span></h4>
-          <ul>
-            <li class="d"><svg class="mi mi--crab" role="img" aria-label="Входит натуральное мясо краба"><use href="#m-crab"/></svg>
-              <div class="d__row"><span class="d__name"><span>Тартар из&nbsp;мяса камчатского краба</span></span><span class="d__price">1&nbsp;450&nbsp;₽</span></div>
-              <div class="d__sub"><span class="d__it">с&nbsp;соусом понзу и&nbsp;миндальными лепестками</span><span class="d__w">160&nbsp;г</span></div></li>
-            <li class="d">
-              <div class="d__row"><span class="d__name"><span>Тартар из&nbsp;лосося</span></span><span class="d__price">990&nbsp;₽</span></div>
-              <div class="d__sub"><span class="d__it">с&nbsp;кремом пармезан и&nbsp;соусом шисо</span><span class="d__w">160&nbsp;г</span></div></li>
-          </ul>
-        </section>
-        <section class="msec">
-          <h4 class="msec__h"><span>На&nbsp;компанию</span></h4>
-          <ul>
-            <li class="d">
-              <div class="d__row"><span class="d__name"><span>Плато на&nbsp;льду</span></span><span class="d__price">4&nbsp;500&nbsp;₽</span></div>
-              <div class="d__sub"><span class="d__it">гребешок и&nbsp;тигровая креветка <span class="nb"><span class="nb">су-вид</span></span>, пряный лосось, филе копчёного угря, магаданская креветка, филе тунца</span><span class="d__w">600&nbsp;г</span></div></li>
-          </ul>
-        </section>
-        <section class="msec">
-          <h4 class="msec__h"><span>Горячие закуски</span></h4>
-          <ul>
-            <li class="d">
-              <div class="d__row"><span class="d__name"><span>Запечённая устрица</span></span><span class="d__price">990 / 890 / 750&nbsp;₽</span></div>
-              <div class="d__sub"><span class="d__it">с&nbsp;крабом<svg class="mi mi--in mi--crab" role="img" aria-label="входит натуральное мясо краба"><use href="#m-crab"/></svg> <span class="d__sl">/</span> с&nbsp;гребешком <span class="d__sl">/</span> с&nbsp;креветкой</span><span class="d__w">1&nbsp;шт.</span></div></li>
-            <li class="d"><svg class="mi mi--hat" role="img" aria-label="Шеф-повар рекомендует"><use href="#m-hat"/></svg>
-              <div class="d__row"><span class="d__name"><span>Трио гребешка</span></span><span class="d__price">1&nbsp;450&nbsp;₽</span></div>
-              <div class="d__sub"><span class="d__it">мясо краба, шпинат с&nbsp;кедровым орехом, батат с&nbsp;горгонзолой</span><span class="d__w">180&nbsp;г</span></div></li>
-            <li class="d">
-              <div class="d__row"><span class="d__name"><span>Мидии в&nbsp;соусе</span></span><span class="d__price">990&nbsp;₽</span></div>
-              <div class="d__sub"><span class="d__it">винном, томатном или&nbsp;сливочном</span><span class="d__w">450&nbsp;г</span></div></li>
-          </ul>
-        </section>
-        <section class="msec">
-          <h4 class="msec__h"><span>Салаты</span></h4>
-          <ul>
-            <li class="d"><svg class="mi mi--hat" role="img" aria-label="Шеф-повар рекомендует"><use href="#m-hat"/></svg>
-              <div class="d__row"><span class="d__name"><span>Фрутти ди маре</span></span><span class="d__price">1&nbsp;490&nbsp;₽</span></div>
-              <div class="d__sub"><span class="d__it">с&nbsp;морепродуктами, авокадо гриль и&nbsp;попкорном из&nbsp;пармезана</span><span class="d__w">300&nbsp;г</span></div></li>
-          </ul>
-        </section>
-        <section class="msec">
-          <h4 class="msec__h"><span>Супы</span></h4>
-          <ul>
-            <li class="d"><svg class="mi mi--hat" role="img" aria-label="Шеф-повар рекомендует"><use href="#m-hat"/></svg>
-              <div class="d__row"><span class="d__name"><span>Уха от&nbsp;шефа</span></span><span class="d__price">850&nbsp;₽</span></div>
-              <div class="d__sub"><span class="d__it">с&nbsp;гребешком и&nbsp;белой рыбой</span><span class="d__w">490&nbsp;г</span></div></li>
-          </ul>
-        </section>
-        <section class="msec">
-          <h4 class="msec__h"><span>Паста</span></h4>
-          <ul>
-            <li class="d"><svg class="mi mi--crab" role="img" aria-label="Входит натуральное мясо краба"><use href="#m-crab"/></svg>
-              <div class="d__row"><span class="d__name"><span>Трюфельные лаганелле</span></span><span class="d__price">1&nbsp;890&nbsp;₽</span></div>
-              <div class="d__sub"><span class="d__it">с&nbsp;клешнёй краба и&nbsp;томатами конкассе</span><span class="d__w">280&nbsp;г</span></div></li>
-          </ul>
-        </section>
-        </div>
-        <div class="sheet__col">
-        <section class="msec">
-          <h4 class="msec__h"><span>Рыба и&nbsp;морепродукты</span></h4>
-          <ul>
-            <li class="d d--tight"><svg class="mi mi--hat" role="img" aria-label="Шеф-повар рекомендует"><use href="#m-hat"/></svg>
-              <div class="d__row"><span class="d__name"><span>Плато из&nbsp;морепродуктов гриль</span></span><span class="d__price">4&nbsp;900 / 9&nbsp;800&nbsp;₽</span></div>
-              <div class="d__sub"><span class="d__it">гребешок, осьминог, мидии, кальмар, тигровая креветка, дорадо, палтус, судак, изумдай</span></div>
-              <div class="d__sub"><span class="d__w">750&nbsp;г на&nbsp;двоих / 1&nbsp;500&nbsp;г на&nbsp;четверых</span></div></li>
-            <li class="d">
-              <div class="d__row"><span class="d__name"><span>Осьминог гриль</span></span><span class="d__price">1&nbsp;390&nbsp;₽</span></div>
-              <div class="d__sub"><span class="d__it">с&nbsp;печёным картофелем и&nbsp;кремом из&nbsp;пармезана</span><span class="d__w">220&nbsp;г</span></div></li>
-            <li class="d">
-              <div class="d__row"><span class="d__name"><span>Донской судак</span></span><span class="d__price">890&nbsp;₽</span></div>
-              <div class="d__sub"><span class="d__it">с&nbsp;картофельным пюре, шпинатом и&nbsp;соусом из&nbsp;устриц</span><span class="d__w">270&nbsp;г</span></div></li>
-          </ul>
-        </section>
-        <section class="msec">
-          <h4 class="msec__h"><span>Из&nbsp;мяса и&nbsp;птицы</span></h4>
-          <ul>
-            <li class="d">
-              <div class="d__row"><span class="d__name"><span>Утиное филе</span></span><span class="d__price">1&nbsp;350&nbsp;₽</span></div>
-              <div class="d__sub"><span class="d__it">с&nbsp;печёным бататом, горгонзолой и&nbsp;<span class="nb">медово-горчичным</span> соусом</span><span class="d__w">230&nbsp;г</span></div></li>
-          </ul>
-        </section>
-        <section class="msec">
-          <h4 class="msec__h"><span>На&nbsp;углях</span></h4>
-          <ul>
-            <li class="d">
-              <div class="d__row"><span class="d__name"><span>Каре ягнёнка</span></span><span class="d__price">990&nbsp;₽</span></div>
-              <div class="d__sub"><span class="d__w">за&nbsp;100&nbsp;г</span></div></li>
-            <li class="d">
-              <div class="d__row"><span class="d__name"><span>Шашлык из&nbsp;говяжьей вырезки</span></span><span class="d__price">890&nbsp;₽</span></div>
-              <div class="d__sub"><span class="d__w">за&nbsp;100&nbsp;г</span></div></li>
-          </ul>
-        </section>
-        <section class="msec">
-          <h4 class="msec__h"><span>Сезонное предложение</span></h4>
-          <ul>
-            <li class="d">
-              <div class="d__row"><span class="d__name"><span>Веллингтон</span></span><span class="d__price">1&nbsp;290&nbsp;₽</span></div>
-              <div class="d__sub"><span class="d__it">из&nbsp;средиземноморского сибаса с&nbsp;трюфелем</span><span class="d__w">170&nbsp;г</span></div></li>
-          </ul>
-        </section>
-        <section class="msec">
-          <h4 class="msec__h"><span>Десерты</span></h4>
-          <ul>
-            <li class="d"><svg class="mi mi--star" role="img" aria-label="Фирменное блюдо"><use href="#m-star"/></svg>
-              <div class="d__row"><span class="d__name"><span>Шоколадный торт</span></span><span class="d__price">650&nbsp;₽</span></div>
-              <div class="d__sub"><span class="d__w">130&nbsp;г</span></div></li>
-          </ul>
-        </section>
-        <section class="msec" data-when="winter">
-          <h4 class="msec__h"><span>К&nbsp;зиме, из&nbsp;бара</span></h4>
-          <ul>
-            <li class="d">
-              <div class="d__row"><span class="d__name"><span>Глинтвейн классический</span></span><span class="d__price">690&nbsp;₽</span></div>
-              <div class="d__sub"><span class="d__w">200&nbsp;мл</span></div></li>
-            <li class="d">
-              <div class="d__row"><span class="d__name"><span>Глинтвейн безалкогольный</span></span><span class="d__price">550&nbsp;₽</span></div>
-              <div class="d__sub"><span class="d__w">200&nbsp;мл</span></div></li>
-            <li class="d">
-              <div class="d__row"><span class="d__name"><span>Фирменный чай</span></span><span class="d__price">450 / 600&nbsp;₽</span></div>
-              <div class="d__sub"><span class="d__it">облепиха; молочный улун с&nbsp;манго; <span class="nb"><span class="nb">саган-дайля</span></span> с&nbsp;грушей</span><span class="d__w">500 / 1&nbsp;000&nbsp;мл</span></div></li>
-          </ul>
-        </section>
-        </div>
-        <ul class="legend" aria-label="Значки в меню">
-          <li><svg class="mi mi--crab" aria-hidden="true"><use href="#m-crab"/></svg><span>в&nbsp;данные блюда входит натуральное мясо краба</span></li>
-          <li><svg class="mi mi--hat" aria-hidden="true"><use href="#m-hat"/></svg><span><span class="nb">шеф-повар</span> рекомендует</span></li>
-          <li><svg class="mi mi--star" aria-hidden="true"><use href="#m-star"/></svg><span>фирменное блюдо</span></li>
-        </ul>
-      </div>
-      <p class="sheet__fine">Данное меню является информационным. Подробную информацию о&nbsp;продукции уточняйте у&nbsp;администратора.</p>
-    </article>
-</div></section></main>
+<main>
+<div class="mparts" aria-label="Разделы меню"><a class="btn btn--ghost" href="#kuhnya">Кухня</a><a class="btn btn--ghost" href="#sezon">Сезонное предложение</a><a class="btn btn--ghost" href="#bar">Бар</a><a class="btn btn--ghost" href="#banket">Банкетное меню</a><a class="btn btn--ghost" href="#detskoe">Детское меню</a></div>
+<section class="mpages" id="kuhnya"><h2 class="h2">Кухня</h2><div class="mpages__g"><a href="menu/kuhnya-1.jpg" target="_blank" rel="noopener"><img src="menu/kuhnya-1.jpg" width="1400" height="1980" alt="Кухня, лист 1: названия и цены" loading="lazy" decoding="async"></a><a href="menu/kuhnya-2.jpg" target="_blank" rel="noopener"><img src="menu/kuhnya-2.jpg" width="1400" height="1980" alt="Кухня, лист 2: названия и цены" loading="lazy" decoding="async"></a></div></section>
+<section class="mpages" id="sezon"><h2 class="h2">Сезонное предложение</h2><div class="mpages__g"><a href="menu/sezon-1.jpg" target="_blank" rel="noopener"><img src="menu/sezon-1.jpg" width="1086" height="2400" alt="Сезонное предложение, лист 1: названия и цены" loading="lazy" decoding="async"></a></div></section>
+<section class="mpages" id="bar"><h2 class="h2">Бар</h2><div class="mpages__g"><a href="menu/bar-1.jpg" target="_blank" rel="noopener"><img src="menu/bar-1.jpg" width="1400" height="1980" alt="Бар, лист 1: названия и цены" loading="lazy" decoding="async"></a><a href="menu/bar-2.jpg" target="_blank" rel="noopener"><img src="menu/bar-2.jpg" width="1400" height="1980" alt="Бар, лист 2: названия и цены" loading="lazy" decoding="async"></a></div></section>
+<section class="mpages" id="banket"><h2 class="h2">Банкетное меню</h2><div class="mpages__g"><a href="menu/banket-1.jpg" target="_blank" rel="noopener"><img src="menu/banket-1.jpg" width="1400" height="1980" alt="Банкетное меню, лист 1: названия и цены" loading="lazy" decoding="async"></a></div></section>
+<section class="mpages" id="detskoe"><h2 class="h2">Детское меню</h2><div class="mpages__g"><a href="menu/detskoe-1.jpg" target="_blank" rel="noopener"><img src="menu/detskoe-1.jpg" width="1086" height="2400" alt="Детское меню, лист 1: названия и цены" loading="lazy" decoding="async"></a></div></section>
+<p class="mhint">Нажмите на лист, чтобы открыть крупно.</p>
+</main>
 <style>
 .sal-fab{position:fixed;left:16px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:61;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px 0 12px;border-radius:999px;border:1px solid rgba(244,236,220,.3);background:rgba(7,13,34,.92);color:#f4ecdc;font:500 14px/1 var(--sans);cursor:pointer;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 .sal-fab i{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 6px;border-radius:99px;background:var(--accent);color:#1a1405;font:600 12px/1 var(--sans);font-style:normal}
