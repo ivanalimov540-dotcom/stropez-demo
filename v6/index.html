@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru" data-season="winter">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b1020">
+<title>St.&nbsp;Tropez — ресторан морской кухни в Ростове-на-Дону — макет</title>
+<meta property="og:title" content="St. Tropez — макет сайта">
+<meta property="og:image" content="https://ivanalimov540-dotcom.github.io/stropez-demo/img/hero-w-m.jpg">
+<link rel="icon" href="../img/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600&display=swap">
+<script>if(/[?&]season=summer/.test(location.search))document.documentElement.setAttribute('data-season','summer')</script>
+<style>
+:root{--ink:#0b1020;--ink2:#121930;--cream:#f1e9da;--text:#f3ecdd;--dark:#1b1a20;--gold:#e8b75c;--pad:clamp(20px,5vw,80px);--sec:clamp(72px,11vw,160px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--text);font:400 17px/1.6 Raleway,system-ui,sans-serif;font-variant-numeric:lining-nums;-webkit-font-smoothing:antialiased}
+[data-season=winter] [data-when=summer],[data-season=summer] [data-when=winter]{display:none!important}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-weight:300;line-height:1.08;letter-spacing:-.015em;margin:0}
+h2{font-size:clamp(38px,6vw,84px)}
+h3{font-size:clamp(22px,2.2vw,30px);font-weight:400}
+p{margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px;border:1px solid currentColor;background:none;color:inherit;font:500 13px/1 Raleway,sans-serif;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.btn:hover{background:var(--text);color:var(--ink);border-color:var(--text)}
+.btn--gold{background:var(--gold);border-color:var(--gold);color:#1a1405}
+.light .btn:hover{background:var(--dark);border-color:var(--dark);color:var(--cream)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+.mock{position:absolute;z-index:6;top:0;left:0;right:0;text-align:center;font-size:12px;padding:5px;color:rgba(243,236,221,.55)}
+.top{position:fixed;z-index:20;left:0;right:0;top:0;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:26px var(--pad) 14px;}
+.top.on{background:#0b1020;padding-block:12px}
+.top__logo{grid-column:2}.top__logo img{width:clamp(132px,13vw,180px);height:auto}
+.burger{justify-self:start;display:flex;align-items:center;gap:12px;min-height:44px;background:none;border:0;color:inherit;font:500 12px Raleway,sans-serif;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;padding:0}
+.burger i{width:28px;height:7px;border-block:1px solid currentColor}
+.top__r{justify-self:end;display:flex;align-items:center;gap:22px}
+.season{display:flex;gap:2px}
+.season button{min-height:44px;padding:0 9px;background:none;border:0;color:inherit;opacity:.55;font:500 12px Raleway,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.season button[aria-pressed=true]{opacity:1;text-decoration:underline;text-underline-offset:7px;text-decoration-color:var(--gold)}
+.top .btn{min-height:44px;padding:0 22px}
+
+.nav{position:fixed;inset:0;z-index:40;background:var(--ink);display:none;flex-direction:column;align-items:center;justify-content:center;gap:clamp(4px,1.4vh,14px);overflow:auto}
+.nav.open{display:flex}
+.nav a{font-size:clamp(28px,5vh,48px);font-weight:300;text-decoration:none;line-height:1.3}
+.nav a:hover{color:var(--gold)}
+.nav button{position:absolute;top:24px;left:var(--pad)}
+
+.hero{position:relative;height:100vh;height:100svh;min-height:600px;display:flex;align-items:flex-end;justify-content:center;text-align:center}
+.hero picture,.full picture{position:absolute;inset:0}
+.hero img,.full img{width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,26,.6),rgba(8,12,26,.12) 30%,rgba(8,12,26,.35) 62%,var(--ink))}
+.hero__t{position:relative;z-index:2;padding:0 var(--pad) clamp(40px,8vh,88px);text-shadow:0 2px 24px rgba(5,8,20,.8)}
+.hero h1{font-size:clamp(36px,6vw,88px)}
+.hero h1 span{display:block}
+.hero p{margin:22px 0 30px;font-size:14px;letter-spacing:.18em;text-transform:uppercase}
+.hero .btn{text-shadow:none}
+
+.sec{padding:var(--sec) var(--pad)}
+.light{background:var(--cream);color:var(--dark)}
+.head{text-align:center;margin-bottom:clamp(36px,5vw,72px)}
+.head p{margin:20px auto 0;max-width:36ch;font-size:clamp(17px,1.6vw,21px)}
+
+.news{display:grid;gap:40px 28px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));max-width:1280px;margin:0 auto}
+.news article{display:flex;flex-direction:column}
+.news img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.news .date{margin:22px 0 6px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#8a6a2c}
+.news a{margin-top:14px;align-self:flex-start;text-underline-offset:6px;min-height:44px;display:inline-flex;align-items:center}
+
+.full{position:relative;min-height:92vh;display:flex;align-items:flex-end;padding:var(--pad);color:var(--text)}
+.full:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,26,0) 40%,rgba(8,12,26,.85))}
+.full>div{position:relative;z-index:2;max-width:760px}
+.full p{margin:16px 0 26px;font-size:19px}
+
+.about{display:grid;gap:40px;align-items:center;max-width:1280px;margin:0 auto}
+.about img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.about p{margin:26px 0 30px;font-size:clamp(18px,1.7vw,23px);max-width:30ch}
+
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:min(78vw,400px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--pad) 18px;scrollbar-width:thin}
+.strip figure{margin:0;scroll-snap-align:center}
+.strip img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.strip figcaption{padding-top:12px;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+
+.dishes{display:grid;grid-template-columns:1fr 1fr;gap:28px 14px;max-width:1360px;margin:0 auto}
+.dishes figure{margin:0}
+.dishes img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.dishes figcaption{padding-top:12px;line-height:1.4}
+.dishes b{display:block;font-weight:500;color:var(--gold)}
+.center{text-align:center;margin-top:48px}
+
+.rates{width:100%;max-width:760px;margin:0 auto;border-collapse:collapse}
+.rates th,.rates td{padding:16px 6px;border-bottom:1px solid rgba(27,26,32,.18);text-align:right;font-weight:400}
+.rates th:first-child,.rates td:first-child{text-align:left}
+.rates thead th{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.rates td:not(:first-child){white-space:nowrap}
+@media(max-width:899px){.rates{font-size:15px}.rates thead th{letter-spacing:.04em;font-size:11px}.rates th,.rates td{padding:14px 3px}}
+.note{text-align:center;margin:28px auto 0;max-width:56ch;font-size:15px;opacity:.8}
+
+.duo{display:grid}
+.duo .full{min-height:78vh}
+
+.partners{text-align:center}
+.partners .btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:34px}
+
+.contacts{display:grid;gap:36px;max-width:1180px;margin:0 auto;text-align:center}
+.contacts h3{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;margin-bottom:14px;color:var(--gold)}
+.contacts a{text-decoration:none;display:inline-block;padding:4px 0}
+.contacts a:hover{color:var(--gold)}
+
+.reviews{display:grid;gap:40px;max-width:1080px;margin:0 auto;text-align:center}
+.reviews blockquote{margin:0;font-size:clamp(20px,2vw,27px);font-weight:300;line-height:1.45}
+.reviews cite{display:block;margin-top:16px;font-style:normal;font-size:13px;opacity:.7}
+
+footer{padding:40px var(--pad) 110px;font-size:13px;text-align:center;opacity:.65}
+
+dialog{width:min(520px,calc(100vw - 24px));max-height:92vh;border:0;padding:32px 24px;background:var(--cream);color:var(--dark)}
+dialog::backdrop{background:rgba(5,8,20,.75)}
+dialog h2{font-size:34px;margin-bottom:22px}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:grid;gap:5px;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.form .w{grid-column:1/-1}
+.form input,.form select{width:100%;min-height:48px;border:0;border-bottom:1px solid rgba(27,26,32,.35);border-radius:0;background:transparent;font:400 17px Raleway,sans-serif;color:inherit}
+.x{position:absolute;right:12px;top:8px;width:44px;height:44px;border:0;background:none;font-size:26px;cursor:pointer;color:inherit}
+#done{margin-top:16px;min-height:1.6em}
+
+.bar{position:fixed;z-index:15;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(11,16,32,.96);color:var(--text)}
+.bar .btn{flex:1;min-height:48px;padding:0 10px}
+
+@media(min-width:900px){
+ .about{grid-template-columns:1fr 1fr;gap:96px}
+ .dishes{grid-template-columns:repeat(4,1fr);gap:24px}
+ .duo{grid-template-columns:1fr 1fr}
+ .contacts{grid-template-columns:repeat(3,1fr)}
+ .reviews{grid-template-columns:1fr 1fr;gap:72px}
+ .bar{display:none}
+ footer{padding-bottom:40px}
+}
+@media(max-width:899px){
+ .top{padding:28px 16px 10px;grid-template-columns:auto 1fr auto}
+ .top__logo{grid-column:2;justify-self:center}.top__logo img{width:118px}
+ .burger span,.top .btn{display:none}
+ .season button{padding:0 6px;letter-spacing:.08em}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="mock">Макет сайта · Иван Алимов</div>
+<header class="top" id="top">
+  <button class="burger" id="open" aria-label="Открыть меню сайта"><i></i><span>Меню</span></button>
+  <a class="top__logo" href="#start"><img src="../img/logo-h-light.png" width="640" height="131" alt="St. Tropez"></a>
+  <div class="top__r">
+    <div class="season" role="group" aria-label="Сезон"><button data-s="winter">Зима</button><button data-s="summer">Лето</button></div>
+    <button class="btn" data-book>Забронировать</button>
+  </div>
+</header>
+
+<nav class="nav" id="nav" aria-label="Разделы сайта">
+  <button class="btn" id="close">Закрыть</button>
+  <a href="#afisha">Афиша</a><a href="#restoran">Ресторан</a><a href="#menu">Меню</a>
+  <a href="#bassein" data-when="summer">Бассейн</a>
+  <a href="#karaoke">Караоке</a><a href="#bankety">Банкеты</a><a href="#detyam">Детям</a><a href="#partnery">Партнёрам</a><a href="#kontakty">Контакты</a>
+</nav>
+
+<main id="start">
+<section class="hero">
+  <picture data-when="winter"><source media="(min-width:900px)" srcset="../img/hero-w.jpg"><img src="../img/hero-w-m.jpg" alt="Вечер в зале: лампа с золотым плафоном и синие бокалы"></picture>
+  <picture data-when="summer"><source media="(min-width:900px)" srcset="../img/hero-s.jpg"><img src="../img/hero-s-m.jpg" alt="Бассейн летом: шезлонги под белыми зонтами и пальмы" loading="lazy"></picture>
+  <div class="hero__t">
+    <h1 data-when="winter"><span>Морская кухня.</span><span>Живой аквариум.</span><span>Долгий вечер.</span></h1>
+    <h1 data-when="summer"><span>Бассейн.</span><span>Морская кухня.</span><span>Лето в городе.</span></h1>
+    <p>Ростов-на-Дону, проспект Стачки, 213</p>
+    <button class="btn btn--gold" data-book>Забронировать</button>
+  </div>
+</section>
+
+<section class="sec light" id="afisha">
+  <div class="head"><h2>Афиша</h2></div>
+  <div class="news">
+    <article data-when="winter"><img src="../img/kids-dough.jpg" alt="Дети лепят из теста на мастер-классе" loading="lazy"><p class="date">23 и 28 декабря, 14:00</p><h3>Детская ёлка</h3><p>4 000 ₽. Мест немного.</p><a href="#" data-book>Записать ребёнка</a></article>
+    <article data-when="winter"><img src="../img/ny-toast.jpg" alt="Бокалы на фоне новогодних огней" loading="lazy"><p class="date">24–27 декабря</p><h3>Новогодние корпоративы</h3><p>2 500 ₽ с человека.</p><a href="#" data-book>Выбрать дату</a></article>
+    <article><img src="../img/sax.jpg" alt="Саксофонист играет в ресторане" loading="lazy"><p class="date">Пятница и суббота, 20:00</p><h3>Живая музыка</h3><p>Ужин под саксофон и голос.</p><a href="#" data-book>Забронировать стол</a></article>
+    <article data-when="summer"><img src="../img/karaoke.jpg" alt="Звезда из огней у входа в караоке «Монако»" loading="lazy"><p class="date">Пятница и суббота, 21:00</p><h3>Караоке «Монако»</h3><p>Поём до пяти утра.</p><a href="#karaoke">Подробнее</a></article>
+    <article data-when="summer"><img src="../img/cabanas-wide.jpg" alt="Шатры у бассейна" loading="lazy"><p class="date">Каждый день, 12:00–20:00</p><h3>День у воды</h3><p>Шезлонг и полотенце в цене.</p><a href="#bassein">Тарифы</a></article>
+  </div>
+</section>
+
+<section class="sec" id="restoran">
+  <div class="about">
+    <img src="../img/hall.jpg" alt="Накрытый стол в зале: синие бокалы и мягкие кресла" loading="lazy">
+    <div>
+      <h2>Море в центре зала</h2>
+      <p>Камчатский краб, устрицы, гребешки и морские ежи ждут в нашем аквариуме.</p>
+      <button class="btn" data-book>Стол у аквариума</button>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-inline:0;padding-top:0" aria-label="Атмосфера">
+  <div class="strip" tabindex="0">
+    <figure><img src="../img/aqua-crab.jpg" alt="Камчатский краб в руках повара" loading="lazy"><figcaption>Краб</figcaption></figure>
+    <figure><img src="../img/aqua-oyster.jpg" alt="Устрицы из аквариума" loading="lazy"><figcaption>Устрицы</figcaption></figure>
+    <figure><img src="../img/aqua-urchin.jpg" alt="Морские ежи" loading="lazy"><figcaption>Морские ежи</figcaption></figure>
+    <figure><img src="../img/champagne.jpg" alt="Шампанское наливают в ряд бокалов" loading="lazy"><figcaption>Поводы</figcaption></figure>
+    <figure><img src="../img/sax.jpg" alt="Саксофон крупным планом" loading="lazy"><figcaption>Музыка</figcaption></figure>
+  </div>
+</section>
+
+<section class="sec" id="menu" style="padding-top:0">
+  <div class="head"><h2>Кухня</h2><p>То, за чем возвращаются.</p></div>
+  <div class="dishes">
+    <figure><img src="../img/dish-tartare.jpg" alt="Тартар из камчатского краба, сверху льют соус" loading="lazy"><figcaption>Тартар из камчатского краба<b>1 450 ₽</b></figcaption></figure>
+    <figure data-when="winter"><img src="../img/dish-plateau.jpg" alt="Плато морепродуктов на льду" loading="lazy"><figcaption>Плато на льду<b>4 500 ₽</b></figcaption></figure>
+    <figure data-when="summer"><img src="../img/dish-plateau-pool.jpg" alt="Морепродукты и вино у бассейна" loading="lazy"><figcaption>Морепродукты у бассейна</figcaption></figure>
+    <figure><img src="../img/dish-duck.jpg" alt="Утиное филе и бокал красного вина" loading="lazy"><figcaption>Утиное филе с бататом<b>1 350 ₽</b></figcaption></figure>
+    <figure><img src="../img/dish-foie.jpg" alt="Фуа-гра с ягодами" loading="lazy"><figcaption>Фуа-гра с ягодами<b>2 900 ₽</b></figcaption></figure>
+  </div>
+  <div class="center"><a class="btn" data-keep href="menu.html">Всё меню</a></div>
+</section>
+
+<section class="full" data-when="summer" id="bassein">
+  <picture><source media="(min-width:900px)" srcset="../img/pool-aerial-wide.jpg"><img src="../img/pool-aerial-tall.jpg" alt="Бассейн сверху" loading="lazy"></picture>
+  <div><h2>42 метра воды</h2><p>Подогрев, гидромассаж и два водопада.</p><button class="btn" data-book>Забронировать шезлонг</button></div>
+</section>
+<section class="sec light" data-when="summer" aria-label="Тарифы бассейна">
+  <table class="rates">
+    <thead><tr><th>Тарифы</th><th>Пн–Чт</th><th>Пт–Вс, праздники</th></tr></thead>
+    <tbody>
+      <tr><td>Взрослый</td><td>2 500 ₽</td><td>3 500 ₽</td></tr>
+      <tr><td>Детский</td><td>1 250 ₽</td><td>1 750 ₽</td></tr>
+      <tr><td>VIP-шезлонг</td><td>3 000 ₽</td><td>4 000 ₽</td></tr>
+      <tr><td>«Ракушка»</td><td>5 000 ₽</td><td>7 000 ₽</td></tr>
+      <tr><td>Беседка VIP Kabana</td><td colspan="2">депозит 10 000 ₽ и вход</td></tr>
+      <tr><td>Шатёр № 1, до 30 человек</td><td colspan="2">депозит 50 000 ₽</td></tr>
+      <tr><td>Шатры № 2–4, до 15 человек</td><td colspan="2">депозит 30 000 ₽</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Дети до 3 лет бесплатно, с 12 лет по взрослому тарифу. Справки не нужны. Со своей едой и напитками нельзя. Без брони пускаем, если есть места.</p>
+</section>
+
+<section class="full" id="karaoke">
+  <picture><img src="../img/karaoke.jpg" alt="Караоке «Монако»" loading="lazy" style="object-position:center 30%"></picture>
+  <div><h2>Монако поёт до утра</h2><p>Пятница и суббота, с 21:00 до 05:00. Бронь заранее, с депозитом.</p><button class="btn" data-book>Забронировать стол</button></div>
+</section>
+
+<div class="duo">
+  <section class="full" id="bankety">
+    <picture><img src="../img/champagne.jpg" alt="Шампанское для банкета" loading="lazy"></picture>
+    <div><h2>Ваш повод</h2><p>Свадьбы, юбилеи и корпоративы на 30–50 человек.</p><button class="btn" data-book>Обсудить банкет</button></div>
+  </section>
+  <section class="full" id="detyam">
+    <picture><img src="../img/kids-slide.jpg" alt="Детская горка у бассейна" loading="lazy" style="object-position:center 80%"></picture>
+    <div><h2>Детям</h2><p data-when="winter">Мастер-классы по воскресеньям в 14:00.</p><p data-when="summer">Свой бассейн с горкой и площадка с батутом.</p><button class="btn" data-book>Записаться</button></div>
+  </section>
+</div>
+
+<section class="sec light partners" id="partnery">
+  <h2>Партнёрам</h2>
+  <div class="head" style="margin:0"><p>Коллаборации, мероприятия, реклама: напишите нам.</p></div>
+  <div class="btns"><a class="btn" href="mailto:promo.st.tropez@yandex.ru">Написать на почту</a><a class="btn" href="tel:+79064283656">+7 906 428-36-56</a></div>
+</section>
+
+<section class="sec" id="kontakty">
+  <div class="head"><h2>Ждём вас</h2></div>
+  <div class="contacts">
+    <div><h3>Адрес</h3><p>Ростов-на-Дону,<br>проспект Стачки, 213<br>Охраняемая парковка</p><a href="https://yandex.ru/maps/org/st_tropez/1056359194/" target="_blank" rel="noopener">Построить маршрут →</a></div>
+    <div><h3>Часы</h3><p>Ресторан: 12:00–00:00<br><span data-when="summer">Бассейн: 12:00–20:00<br></span>Живая музыка: пт, сб с 20:00<br>Караоке: пт, сб 21:00–05:00</p></div>
+    <div><h3>Связь</h3><a href="tel:+79064283656">+7 906 428-36-56</a><br><a href="tel:+79281664252">+7 928 166-42-52</a><br><a href="mailto:promo.st.tropez@yandex.ru">promo.st.tropez@yandex.ru</a><br><a href="https://t.me/St_Tropezz213" target="_blank" rel="noopener">Telegram</a> · <a href="https://vk.com/poolcaferostov" target="_blank" rel="noopener">ВКонтакте</a> · <a href="https://www.instagram.com/st.tropez.poolcafe/" target="_blank" rel="noopener">Instagram*</a></div>
+  </div>
+</section>
+
+<section class="sec light" aria-label="Отзывы гостей">
+  <div class="head"><h2>4,9</h2><p>811 отзывов на Яндекс Картах, на 6 октября 2026</p></div>
+  <div class="reviews">
+    <blockquote>«Красивый оазис в суете города. Вкусно, уютно, вежливый персонал. Так же прекрасно, как и 12 лет назад».<cite>Алина Белик, 29 мая 2026</cite></blockquote>
+    <blockquote>«Замечательное место. Универсальное. Летом - это притяжение для отдыха у бассейна. В холодный сезон - это замечательный ресторан и караоке».<cite>Дмитрий Коновалов, 27 декабря 2025</cite></blockquote>
+  </div>
+</section>
+</main>
+
+<footer>ООО «ДОРАДА», ИНН 6163092270, ОГРН 1086163002804<br>* Instagram принадлежит компании Meta, деятельность которой запрещена в России.</footer>
+
+<div class="bar"><button class="btn btn--gold" data-book>Забронировать</button><a class="btn" href="tel:+79064283656">Позвонить</a></div>
+
+<dialog id="book" aria-labelledby="bh">
+  <button class="x" id="bx" aria-label="Закрыть">×</button>
+  <h2 id="bh">Бронь</h2>
+  <form class="form" id="f">
+    <label>Дата<input type="date" id="d" required></label>
+    <label>Время<input type="time" value="19:30" required></label>
+    <label class="w">Гостей<select><option>2</option><option selected>4</option><option>6</option><option>8</option><option>10 и больше</option></select></label>
+    <label class="w">Имя<input type="text" autocomplete="name" required></label>
+    <label class="w">Телефон<input type="tel" autocomplete="tel" required></label>
+    <button class="btn btn--gold w">Отправить</button>
+  </form>
+  <p id="done" role="status"></p>
+</dialog>
+
+<script>
+var $=function(s){return document.querySelector(s)},all=function(s,f){[].forEach.call(document.querySelectorAll(s),f)},root=document.documentElement;
+function season(s){root.setAttribute('data-season',s);all('.season button',function(b){b.setAttribute('aria-pressed',b.dataset.s===s)});all('[data-keep]',function(a){a.href='menu.html?season='+s})}
+all('.season button',function(b){b.onclick=function(){season(b.dataset.s);history.replaceState(null,'',b.dataset.s==='summer'?'?season=summer':location.pathname)}});
+season(root.getAttribute('data-season'));
+var nav=$('#nav');
+$('#open').onclick=function(){nav.classList.add('open');$('#close').focus()};
+$('#close').onclick=function(){nav.classList.remove('open')};
+all('.nav a',function(a){a.onclick=function(){nav.classList.remove('open')}});
+addEventListener('keydown',function(e){if(e.key==='Escape')nav.classList.remove('open')});
+var dlg=$('#book'),d=$('#d'),t=new Date();d.min=d.value=new Date(t-t.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+all('[data-book]',function(b){b.addEventListener('click',function(e){e.preventDefault();$('#done').textContent='';dlg.showModal()})});
+$('#bx').onclick=function(){dlg.close()};
+$('#f').onsubmit=function(e){e.preventDefault();$('#done').textContent='Это макет: заявка не отправлена.'};
+addEventListener('scroll',function(){$('#top').classList.toggle('on',scrollY>60)},{passive:true});
+</script>
+</body>
+</html>
