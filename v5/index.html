@@ -1095,21 +1095,14 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
   <a class="hdr__logo" href="#top" aria-label="St.&nbsp;Tropez, в начало страницы">
     <img src="../img/logo-h-light.png" width="640" height="131" alt="St.&nbsp;Tropez pool cafe">
   </a>
-  <nav class="hdr__nav" aria-label="Разделы страницы">
-    <a href="#bassein" data-when="summer">Бассейн</a>
-    <a href="#restoran">Ресторан</a>
+  <nav class="hdr__nav" aria-label="Меню сайта">
     <a href="#menu">Меню</a>
-    <a href="#karaoke">Караоке</a>
-    <a href="#bankety">Банкеты</a>
-    <a href="#detyam">Детям</a>
-    <a href="#kontakty">Контакты</a>
   </nav>
   <div class="season" role="group" aria-label="Сезон на сайте">
     <button type="button" data-set="winter" aria-pressed="true">Зима</button>
     <button type="button" data-set="summer" aria-pressed="false">Лето</button>
   </div>
-  <a class="hdr__tel" href="tel:+79064283656">+7&nbsp;(906)&nbsp;428-36-56</a>
-  <a class="btn btn--sm hdr__book" href="#bron" data-book="table">Забронировать стол</a>
+  <a class="btn btn--sm hdr__book" href="#" data-book>Забронировать</a>
   <button class="hdr__burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mnav"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
 </header>
 
@@ -1167,26 +1160,15 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
         <p class="hero__kicker" data-when="summer"><span>Ресторан с&nbsp;бассейном. </span><span><span class="nb">Ростов-на-Дону</span>, проспект&nbsp;Стачки,&nbsp;213</span></p>
         <h1 data-when="winter">Морская кухня. <br class="br-d">Живой аквариум</h1>
         <h1 data-when="summer">Бассейн 42&nbsp;метра <br>с&nbsp;подогревом</h1>
-        <p class="hero__rating hero__rating--d"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><span>4,9 на&nbsp;Яндекс Картах, 811&nbsp;отзывов</span></p>
       </div>
 
       <!-- компьютер: панель брони и плашка стоят в одном ряду; на телефоне панели нет, бронь — кнопкой -->
       <div class="hero__mid">
-        <form class="strip" id="strip" action="#bron" aria-label="Быстрая бронь">
-          <label><span>Дата<span class="eg" data-when="summer">пример</span></span><select id="hsDate" aria-label="Дата"></select></label>
-          <label data-when="winter"><span>Время</span><select id="hsTime" aria-label="Время"></select></label>
-          <label><span>Гости</span><select id="hsGuests" aria-label="Число гостей"></select></label>
-          <button class="btn" type="submit" data-when="winter" data-book="table">Забронировать стол</button>
-          <button class="btn" type="submit" data-when="summer" data-book="lounger">Забронировать шезлонг</button>
-        </form>
-        <a class="promo" href="#korporativy" data-when="winter"><b>Новогодние корпоративы</b><span><span>17&#8288;–&#8288;20 и&nbsp;24&#8288;–&#8288;27&nbsp;декабря<span class="promo__c">, </span></span><span class="nb">2&nbsp;500&nbsp;₽ с&nbsp;человека</span></span></a>
+        <a class="promo" href="#korporativy" data-when="winter"><b>Новогодние корпоративы</b><span><span>24&#8288;–&#8288;27&nbsp;декабря<span class="promo__c">, </span></span><span class="nb">2&nbsp;500&nbsp;₽ с&nbsp;человека</span></span></a>
         <a class="promo" href="#bassein" data-when="summer"><b><span class="nb">Взрослый&nbsp;— от&nbsp;2&nbsp;500&nbsp;<span class="rub">₽</span>,</span> <span class="nb">детский&nbsp;— от&nbsp;1&nbsp;250&nbsp;<span class="rub">₽</span></span></b><span>В&nbsp;тариф входит полотенце, раздевалка и&nbsp;шезлонг</span></a>
-        <p class="hero__rating"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><span>4,9 на&nbsp;Яндекс Картах, 811&nbsp;отзывов</span></p>
         <div class="hero__cta" id="heroCta">
-          <a class="btn" href="#bron" data-book="table" data-when="winter">Забронировать стол</a>
+          <a class="btn" href="#" data-book>Забронировать</a>
           <a class="link" href="#menu" data-when="winter"><span>Посмотреть меню</span></a>
-          <a class="btn" href="#bron" data-book="lounger" data-when="summer">Забронировать шезлонг</a>
-          <a class="link" href="#bron" data-book="table" data-when="summer" aria-label="Забронировать стол">или&nbsp;<span>стол</span></a>
         </div>
       </div>
     </div>
@@ -1204,7 +1186,7 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
       <li><b>Ресторан</b> до&nbsp;00:00</li>
     </ul>
     <a class="link hero__menu" href="#menu" data-when="winter">Посмотреть меню</a>
-    <a class="link hero__menu" href="#bron" data-book="table" data-when="summer">Забронировать стол</a>
+    <a class="link hero__menu" href="#menu" data-when="summer">Посмотреть меню</a>
   </div>
  </div>
  <!-- лето: длина пролёта — пока гость листает эту высоту, первый экран стоит на месте -->
@@ -1219,9 +1201,9 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
   <div class="wrap">
     <h2 class="h2" id="afiH">Ближайшие события</h2>
     <div class="afi__grid">
-      <article class="afi__c" data-when="winter"><div class="pic"><img src="../img/kids-dough.jpg" width="1319" height="587" alt="Руки ребёнка и повара месят тесто на столе в муке" loading="lazy" decoding="async"></div><h3 class="h3">Детская новогодняя ёлка</h3><p class="afi__d">23 и&nbsp;28&nbsp;декабря, 14:00 · 4&nbsp;000&nbsp;₽</p><a class="link" href="tel:+79064283656">Записать ребёнка</a></article>
-      <article class="afi__c" data-when="winter"><div class="pic"><img src="../img/ny-toast.jpg" width="1440" height="920" alt="Два бокала игристого на фоне огней новогодней ёлки" loading="lazy" decoding="async"></div><h3 class="h3">Новогодние корпоративы</h3><p class="afi__d">17–20 и&nbsp;24–27&nbsp;декабря · 2&nbsp;500&nbsp;₽ с&nbsp;человека</p><a class="link" href="#korporativy">Выбрать дату</a></article>
-      <article class="afi__c"><div class="pic"><img src="../img/sax.jpg" width="880" height="880" alt="Саксофон в руках музыканта" loading="lazy" decoding="async"></div><h3 class="h3">Живая музыка</h3><p class="afi__d">пятница и&nbsp;суббота, с&nbsp;20:00</p><a class="link" href="https://t.me/St_Tropezz213" target="_blank" rel="noopener">Афиша в&nbsp;Telegram</a></article>
+      <article class="afi__c" data-when="winter"><div class="pic"><img src="../img/kids-dough.jpg" width="1319" height="587" alt="Руки ребёнка и повара месят тесто на столе в муке" loading="lazy" decoding="async"></div><h3 class="h3">Детская новогодняя ёлка</h3><p class="afi__d">28&nbsp;декабря, 14:00 · 4&nbsp;000&nbsp;₽</p><a class="link" href="#" data-book>Записаться</a></article>
+      <article class="afi__c" data-when="winter"><div class="pic"><img src="../img/ny-toast.jpg" width="1440" height="920" alt="Два бокала игристого на фоне огней новогодней ёлки" loading="lazy" decoding="async"></div><h3 class="h3">Новогодние корпоративы</h3><p class="afi__d">24–27&nbsp;декабря · 2&nbsp;500&nbsp;₽ с&nbsp;человека</p><a class="link" href="#" data-book>Забронировать</a></article>
+      <article class="afi__c"><div class="pic"><img src="../img/sax.jpg" width="880" height="880" alt="Саксофон в руках музыканта" loading="lazy" decoding="async"></div><h3 class="h3">Живая музыка</h3><p class="afi__d">пятница и&nbsp;суббота, с&nbsp;20:00</p></article>
       <article class="afi__c" data-when="summer"><div class="pic"><img src="../img/karaoke.jpg" width="885" height="1280" alt="Вывеска MONACO караоке, блестящая звезда и гирлянда тёплых ламп" loading="lazy" decoding="async"></div><h3 class="h3">Караоке «Монако»</h3><p class="afi__d">пятница и&nbsp;суббота, до&nbsp;5&nbsp;утра</p><a class="link" href="#karaoke">Подробнее</a></article>
     </div>
   </div>
@@ -1235,26 +1217,24 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
         <img src="../img/plateau-tall.jpg" width="1200" height="1200" decoding="async" alt="Плато морепродуктов на накрытом столе: тунец, креветки, гребешок, угорь; на фоне лампа с золотым плафоном" loading="lazy">
       </picture>
     </div>
-    <div class="wrap"><h2 class="frame__line" id="seaH">Крабы, устрицы и&nbsp;морские ежи&nbsp;— <br class="br-d">прямо из аквариума</h2></div>
+    <div class="wrap"><h2 class="frame__line frame__line--sm" id="seaH">Крабы, устрицы и&nbsp;морские ежи&nbsp;— <br class="br-d">прямо из аквариума</h2></div>
   </figure>
 
   <div class="wrap g about">
     <div class="about__body">
       <p class="about__say">Камчатский краб, устрицы, гребешки, морские ежи и&nbsp;омары: живые, в&nbsp;нашем аквариуме.</p>
-      <p class="about__cta"><a class="btn" href="#bron" data-book="table">Заказать стол к&nbsp;аквариуму</a></p>
+      <p class="about__cta"><a class="btn" href="#" data-book>Забронировать</a></p>
     </div>
     <figure class="about__pic"><div class="pic"><img src="../img/hall.jpg" width="1100" height="1378" alt="Зал ресторана: длинный стол под белой скатертью, синие бокалы, полки с моделью парусника" loading="lazy" decoding="async"></div><figcaption>Зал ресторана</figcaption></figure>
   </div>
 
   <div class="wrap g aqua">
     <div class="aqua__text">
-      <h3 class="h3">Что есть сегодня</h3>
+      <h3 class="h3">Специальные предложения</h3>
       <p class="deal"><b>Устрицы на&nbsp;100&nbsp;₽ дешевле</b>С&nbsp;понедельника по&nbsp;четверг, весь день. Скидка на&nbsp;меню RAW и&nbsp;морепродукты из&nbsp;аквариума.</p>
     </div>
-    <div class="aqua__pics">
+    <div class="aqua__pics aqua__pics--one">
       <figure><div class="pic"><img src="../img/aqua-crab.jpg" width="560" height="700" alt="Камчатский краб в руках повара" loading="lazy" decoding="async"></div><figcaption>Камчатский краб</figcaption></figure>
-      <figure><div class="pic"><img src="../img/aqua-oyster.jpg" width="560" height="700" alt="Устрицу вскрывают ножом над блюдом со льдом" loading="lazy" decoding="async"></div><figcaption>Устрицы</figcaption></figure>
-      <figure><div class="pic"><img src="../img/aqua-urchin.jpg" width="560" height="700" alt="Морские ежи на голубом льду" loading="lazy" decoding="async"></div><figcaption>Морские ежи</figcaption></figure>
     </div>
   </div>
 </section>
@@ -1298,7 +1278,7 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
     <div class="pool__text">
       <p class="lead">42&nbsp;метра, подогреваемый. Две ванны с&nbsp;гидромассажем, два водопада, донные гейзеры.</p>
       <dl class="facts-dl facts-dl--w"><div><dt>Возраст детей</dt><dd>до&nbsp;3 лет бесплатно, с&nbsp;12 лет&nbsp;— взрослый тариф</dd></div><div><dt>Справки</dt><dd>не нужны</dd></div><div><dt>Своя еда и&nbsp;напитки</dt><dd>нельзя</dd></div><div><dt>Вход без брони</dt><dd>пускаем, если есть свободные места</dd></div></dl>
-      <a class="btn" href="#bron" data-book="lounger" data-own="pool">Забронировать шезлонг</a>
+      <a class="btn" href="#" data-book data-own="pool">Забронировать</a>
     </div>
 
     <article class="sheet sheet--sm tsheet" aria-labelledby="tsH">
@@ -1335,68 +1315,6 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
 
 <!-- ═════ Ресторан ═════ -->
 <!-- ═════ Бронь ═════ -->
-<section class="sec bron" id="bron" aria-labelledby="bronH">
-  <div class="wrap g">
-    <div class="bron__intro">
-      <h2 class="h2" id="bronH"><span data-when="winter">Забронировать стол</span><span data-when="summer">Забронировать шезлонг или&nbsp;стол</span></h2>
-      <p class="lead" data-place-text="table">Рекомендуем бронировать за&nbsp;1&#8288;–&#8288;2&nbsp;дня до&nbsp;визита.</p>
-      <p class="lead" data-place-text="karaoke" hidden>Караоке «Монако» работает в&nbsp;пятницу и&nbsp;субботу с&nbsp;21:00 до&nbsp;05:00.</p>
-      <p class="lead" data-place-text="lounger" hidden>Шезлонги и&nbsp;беседки бронируйте за&nbsp;2&#8288;–&#8288;3&nbsp;дня.</p>
-      <p class="soft" data-place-text="lounger" hidden>На&nbsp;текущий день шезлонги не&nbsp;бронируются.</p>
-      <div class="bron__alt">
-        <a class="btn btn--ghost btn--sm" href="tel:+79064283656"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Позвонить</a>
-        <a class="btn btn--ghost btn--sm" href="https://max.ru/u/f9LHodD0cOLY6bZYK5b7HMwUDsN5VuYbXnABCqWA_l5LHPyPvCZ3Ufo60jg" target="_blank" rel="noopener">Написать в&nbsp;Max</a>
-      </div>
-    </div>
-
-    <div class="bron__form">
-      <form class="form" id="bookForm" novalidate>
-        <fieldset>
-          <legend class="fs__label">Где</legend>
-          <div class="seg" id="placeSeg">
-            <button type="button" data-place="lounger" data-when="summer" aria-pressed="false">У&nbsp;бассейна</button>
-            <button type="button" data-place="table" aria-pressed="true">В&nbsp;ресторане</button>
-            <button type="button" data-place="karaoke" aria-pressed="false">В&nbsp;караоке</button>
-          </div>
-        </fieldset>
-        <fieldset>
-          <legend class="fs__label">Дата <span class="eg" data-when="summer">пример</span></legend>
-          <div class="days" id="days"></div>
-          <label class="other-date">Другая дата <input type="date" id="otherDate" min="2026-12-17" max="2027-03-31" aria-describedby="dateMsg"></label>
-          <p class="field__msg" id="dateMsg" role="alert" hidden></p>
-        </fieldset>
-        <div class="row2">
-          <label class="field" id="timeField"><span>Время</span><select id="fTime" name="time"></select></label>
-          <div class="field"><span id="gLabel">Гости</span>
-            <div class="stepper" role="group" aria-labelledby="gLabel">
-              <output id="gOut" aria-live="polite">4&nbsp;гостя</output>
-              <button type="button" id="gMinus" aria-label="Меньше гостей"><svg class="ic" aria-hidden="true"><use href="#i-minus"/></svg></button>
-              <button type="button" id="gPlus" aria-label="Больше гостей"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></button>
-            </div>
-          </div>
-        </div>
-        <fieldset id="slotsBox">
-          <legend class="fs__label">Свободное время в&nbsp;этот день <span class="eg">пример</span></legend>
-          <div class="chips" id="slots"></div>
-        </fieldset>
-        <div class="row2 row2--np">
-          <label class="field"><span>Имя</span><input type="text" name="name" autocomplete="name" placeholder="Ваше имя" data-req><small class="field__err">Укажите имя</small></label>
-          <label class="field"><span>Телефон</span><input type="tel" name="tel" autocomplete="tel" inputmode="tel" placeholder="+7" data-req><small class="field__err">Укажите телефон: 10 цифр номера</small></label>
-        </div>
-        <label class="field" data-place-text="lounger" hidden><span>Что бронируем</span><select name="kind"><option>Шезлонг</option><option>VIP-шезлонг</option><option>«Ракушка»</option><option>Беседка VIP Kabana</option><option>Шатёр</option></select></label>
-        <label class="field"><span>Комментарий, необязательно</span><textarea name="comment" id="fComment" rows="1" placeholder="Повод, пожелания к столу"></textarea></label>
-        <p class="consent">Нажимая кнопку, вы&nbsp;соглашаетесь на&nbsp;<a class="link" href="#" data-stub="Это макет: здесь откроется политика конфиденциальности">обработку персональных данных</a>.</p>
-        <div class="form__end">
-          <p class="form__sum" id="bookSum">Пятница, 9&nbsp;октября, 19:30, 4&nbsp;гостя</p>
-          <div><button class="btn" type="submit">Забронировать</button></div>
-          <div class="status" id="bookStatus" role="status" aria-live="polite"><b id="bookStatusMain"></b><span>Это&nbsp;макет: заявка не&nbsp;отправлена.</span></div>
-        </div>
-      </form>
-      <p class="note"><span id="noteSlots">Свободное время показано для&nbsp;примера. </span><span data-when="summer">Даты тоже пример. </span>В&nbsp;рабочей версии заявка сразу приходит администраторам.</p>
-    </div>
-  </div>
-</section>
-
 <!-- ═════ Выходные: живая музыка и караоке ═════ -->
 <section class="night weekend" id="vyhodnye" aria-labelledby="wkH">
   <figure class="frame">
@@ -1413,20 +1331,16 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
       </picture>
     </div>
     <div class="wrap">
-      <h2 class="frame__line" id="wkH"><span data-when="winter">Пятница и&nbsp;суббота: музыка, потом караоке до&nbsp;5&nbsp;утра</span><span data-when="summer">Вечером&nbsp;— ужин и&nbsp;живая музыка на&nbsp;летней площадке</span></h2>
+      <h2 class="frame__line" id="wkH"><span data-when="winter">Караоке «Монако»</span><span data-when="summer">Вечером&nbsp;— ужин и&nbsp;живая музыка на&nbsp;летней площадке</span></h2>
     </div>
   </figure>
   <div class="wrap g kara" id="karaoke">
     <div class="kara__body">
-      <h3 class="h3">Караоке «Монако»</h3>
       <p class="kara__star">Караоке до&nbsp;5&nbsp;утра</p>
       <dl class="facts-dl facts-dl--w">
-        <div><dt>Когда</dt><dd>каждую пятницу и&nbsp;субботу, с&nbsp;21:00 до&nbsp;05:00</dd></div>
-        <div><dt>Стоимость</dt><dd><span class="eg">уточним</span></dd></div>
-        <div><dt>Минимальный заказ</dt><dd>нет</dd></div>
-        <div><dt>Бронь</dt><dd>заранее, с&nbsp;депозитом</dd></div>
+        <div><dt>Режим работы</dt><dd>пятница и&nbsp;суббота, 21:00–05:00</dd></div>
       </dl>
-      <a class="btn" href="#bron" data-book="karaoke" data-own="kara">Забронировать стол в&nbsp;караоке</a>
+      <a class="btn" href="#" data-book data-own="kara">Забронировать</a>
     </div>
     <figure class="kara__pic"><div class="pic"><img src="../img/karaoke.jpg" width="885" height="1280" alt="Вывеска MONACO караоке, блестящая звезда и гирлянда тёплых ламп" loading="lazy" decoding="async"></div></figure>
   </div>
@@ -1448,19 +1362,17 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
         <img src="../img/cabanas-tall.jpg" width="1200" height="960" alt="Шатры с белыми шторами и пальмы в лаймовых кашпо у бассейна" loading="lazy" decoding="async">
       </picture>
     </div>
-    <div class="wrap"><h2 class="frame__line" id="banqH">Банкеты на&nbsp;30&#8288;–&#8288;50&nbsp;человек</h2></div>
+    <div class="wrap"><h2 class="frame__line frame__line--sm" id="banqH">События до&nbsp;50&nbsp;человек</h2></div>
   </figure>
 
   <div class="wrap banq__grid">
     <div class="banq__text">
-      <p class="lead">Свадьбы, юбилеи, корпоративы и&nbsp;детские праздники. Поможем подобрать зал и&nbsp;меню.</p>
-      <dl class="facts-dl facts-dl--w"><div><dt>Меню</dt><dd>от&nbsp;<span class="eg">уточним</span>&nbsp;₽ с&nbsp;человека</dd></div><div><dt>Депозит</dt><dd><span class="eg">уточним</span></dd></div><div><dt>Обслуживание</dt><dd><span class="eg">уточним</span></dd></div><div><dt>Свой алкоголь</dt><dd><span class="eg">уточним</span></dd></div></dl>
-      <a class="btn" href="#zayavka" data-own="banq">Оставить заявку</a>
+      <h3 class="h2">События под ключ</h3>
+      <p class="lead">Наш ресторан готов взять организацию события под ключ.</p>
+      <a class="btn" href="#" data-book data-own="banq">Забронировать</a>
     </div>
-    <ul class="halls" aria-label="Залы">
-      <li><h4>«Монако» <span>до&nbsp;50&nbsp;человек</span></h4></li>
-      <li><h4>Винный зал <span>до&nbsp;30&nbsp;человек</span> <span class="eg">вместимость уточним</span></h4></li>
-      <li><h4>Основной зал</h4></li>
+    <ul class="halls" aria-label="Зал">
+      <li><h4>Винный зал</h4></li>
     </ul>
     <div class="banq__pic"><div class="pic"><img src="../img/champagne.jpg" width="1000" height="750" alt="Ряд бокалов, в которые наливают игристое" loading="lazy" decoding="async"></div></div>
     <article class="sheet sheet--sm bmenu" aria-labelledby="bmH">
@@ -1486,41 +1398,9 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
       <div class="ny__body">
         <h3 class="h2">Новогодние корпоративы</h3>
         <p class="ny__price">2&nbsp;500&nbsp;<span class="rub">₽</span> <small>с&nbsp;человека</small></p>
-        <p class="lead">Выберите дату: 17, 18, 19, 20, 24, 25, 26 или&nbsp;27&nbsp;декабря. Другой день по&nbsp;запросу.</p>
-        <fieldset class="ny__dates">
-          <legend class="fs__label">Декабрь 2026</legend>
-          <div class="days" id="nyDays"></div>
-        </fieldset>
-        <div class="ny__act"><a class="btn" href="#zayavka" id="nyGo" data-own="ny">Оставить заявку</a></div>
+        <p class="lead">24, 25, 26 и&nbsp;27&nbsp;декабря. Другой день по&nbsp;запросу.</p>
+        <div class="ny__act"><a class="btn" href="#" data-book data-own="ny">Забронировать</a></div>
       </div>
-    </div>
-  </div>
-
-  <div class="wrap g zay" id="zayavka">
-    <div class="zay__h">
-      <h3 class="h2">Заявка на&nbsp;банкет</h3>
-      <p class="soft">Расскажите о&nbsp;дате и&nbsp;поводе. Перезвоним в&nbsp;течение <span class="eg">уточним</span> минут.</p>
-    </div>
-    <div class="zay__form">
-      <form class="form" id="banqForm" data-own="zay" novalidate>
-        <div class="row2">
-          <label class="field"><span>Дата</span><input type="date" name="date" id="bDate" min="2026-12-17" data-req><small class="field__err">Выберите дату</small></label>
-          <label class="field"><span>Число гостей</span><input type="number" name="guests" min="2" max="300" step="1" inputmode="numeric" placeholder="20" data-req><small class="field__err" id="bGuestsErr">Укажите число гостей, от&nbsp;двух</small></label>
-        </div>
-        <div class="row2 row2--stack">
-          <label class="field"><span>Повод</span><select name="occasion" id="bOcc"><option>Семейный праздник</option><option>Свадьба</option><option>Девичник или мальчишник</option><option>Юбилей</option><option>Корпоратив</option><option id="bOccNy">Новогодний корпоратив</option><option>Детский день рождения</option></select></label>
-          <label class="field"><span>Зал</span><select name="hall"><option>Любой</option><option>«Монако»</option><option>Винный</option><option>Основной</option></select></label>
-        </div>
-        <div class="row2 row2--np">
-          <label class="field"><span>Имя</span><input type="text" name="name" autocomplete="name" placeholder="Ваше имя" data-req><small class="field__err">Укажите имя</small></label>
-          <label class="field"><span>Телефон</span><input type="tel" name="tel" autocomplete="tel" inputmode="tel" placeholder="+7" data-req><small class="field__err">Укажите телефон: 10 цифр номера</small></label>
-        </div>
-        <p class="consent">Нажимая кнопку, вы&nbsp;соглашаетесь на&nbsp;<a class="link" href="#" data-stub="Это макет: здесь откроется политика конфиденциальности">обработку персональных данных</a>.</p>
-        <div class="form__end">
-          <div><button class="btn" type="submit">Оставить заявку</button></div>
-          <div class="status" id="banqStatus" role="status" aria-live="polite"><b id="banqStatusMain"></b><span>Это&nbsp;макет: заявка не&nbsp;отправлена.</span></div>
-        </div>
-      </form>
     </div>
   </div>
 </section>
@@ -1536,7 +1416,7 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
       <h2 class="h2" id="kidsH">Детям</h2>
       
 
-      <div class="mk" data-when="winter"><h3 class="h3">Кулинарные <span class="nb">мастер-классы</span> по&nbsp;воскресеньям, в&nbsp;14:00</h3><p class="soft">Запись по&nbsp;телефону <a href="tel:+79064283656">+7&nbsp;(906)&nbsp;428-36-56</a></p></div>
+      <div class="mk" data-when="winter"><h3 class="h3">Ресторан St.&nbsp;Tropez для&nbsp;детей</h3><p class="soft">С&nbsp;пятницы по&nbsp;воскресенье в&nbsp;ресторане на&nbsp;детской площадке работают аниматоры.</p><p class="soft">По&nbsp;воскресеньям мы&nbsp;проводим детские мастер-классы.</p><p class="kids__act"><a class="btn" href="#" data-book data-own="kids">Записаться</a></p></div>
 
       <div class="mk" data-when="summer">
         <h3 class="h3">Летом&nbsp;— детский бассейн с&nbsp;горкой и&nbsp;игровая площадка</h3>
@@ -1545,7 +1425,7 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
           <li><b>Площадка</b><span>игровая площадка с&nbsp;батутом и&nbsp;турниками</span></li>
           <li><b>Тариф</b><span>детский&nbsp;— 1&nbsp;250&nbsp;₽ с&nbsp;понедельника по&nbsp;четверг, 1&nbsp;750&nbsp;₽ с&nbsp;пятницы по&nbsp;воскресенье и&nbsp;в&nbsp;праздники</span></li>
         </ul>
-        <p class="soft">Детская комната с&nbsp;аниматором: часы работы <span class="eg">уточним</span>.</p>
+        <p class="soft">С&nbsp;пятницы по&nbsp;воскресенье на&nbsp;детской площадке работают аниматоры.</p><p class="kids__act"><a class="btn" href="#" data-book data-own="kids-s">Записаться</a></p>
       </div>
     </div>
     <article class="sheet sheet--sm kmenu" aria-labelledby="kmH">
@@ -1570,7 +1450,7 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
 
 <!-- ═════ Контакты ═════ -->
 <section class="sec partners" id="partnery" aria-labelledby="pH"><div class="wrap">
-  <h2 class="h2" id="pH">Партнёрам</h2><p class="lead">Коллаборации, мероприятия, рекламные интеграции: напишите, обсудим.</p>
+  <h2 class="h2" id="pH">Партнёрам</h2><p class="lead">Коллаборации, мероприятия, рекламные интеграции.</p>
   <div class="partners__act"><a class="btn" href="mailto:promo.st.tropez@yandex.ru">Написать на почту</a><a class="link" href="tel:+79064283656"><span>+7 (906) 428-36-56</span></a></div>
 </div></section>
 
@@ -1591,10 +1471,7 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
       <div class="reach">
         <a class="btn" href="tel:+79064283656"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Позвонить</a>
         <a class="btn" href="https://max.ru/u/f9LHodD0cOLY6bZYK5b7HMwUDsN5VuYbXnABCqWA_l5LHPyPvCZ3Ufo60jg" target="_blank" rel="noopener">Написать в&nbsp;Max</a>
-        <div class="reach__later"><a class="btn btn--ghost" href="https://wa.me/79064283656" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a><span class="soon">появится на&nbsp;новом сайте</span></div>
-        <div class="reach__later"><a class="btn btn--ghost" href="#" data-stub="Telegram появится на новом сайте"><svg class="ic" aria-hidden="true"><use href="#i-tg"/></svg>Telegram</a><span class="soon">появится на&nbsp;новом сайте</span></div>
       </div>
-      <p class="reach__hint">Не&nbsp;дозвонились? Оставьте заявку на&nbsp;сайте или&nbsp;напишите в&nbsp;Max.</p>
     </div>
 
     <div class="cont__side">
@@ -1632,7 +1509,7 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
 <section class="sec rev" id="otzyvy" aria-labelledby="revH">
   <div class="wrap g">
     <div class="rev__side">
-      <h2 class="sr" id="revH">Отзывы гостей</h2>
+      <h2 class="h2 rev__h" id="revH">Отзывы</h2>
       <p class="rev__num">4,9</p>
       <p class="rev__meta">811&nbsp;отзывов, 2&nbsp;314&nbsp;оценок<br>Яндекс Карты, на&nbsp;6&nbsp;октября 2026</p>
       <a class="btn btn--ghost" href="https://yandex.ru/maps/org/st_tropez/1056359194/" target="_blank" rel="noopener">Все отзывы на&nbsp;Яндекс Картах</a>
@@ -1648,20 +1525,6 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
         <blockquote class="quote"><p>Проводили закрытое мероприятие в&nbsp;отдельной комнате, было очень комфортно, персонал приветливый, красивая подача и&nbsp;вкусные блюда</p><footer>Яна Олексюк, 7&nbsp;апреля 2025, Яндекс Карты</footer></blockquote>
         <blockquote class="quote"><p>Все отлично! Обслуживание и&nbsp;еда на&nbsp;высоте. После 20:00 живая музыка и&nbsp;даже детский уголок с&nbsp;аниматором.</p><footer>Мария <span class="nb">Тер-Симонян</span>, 24&nbsp;февраля 2025, Яндекс Карты</footer></blockquote>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═════ Финал: знак, фраза ресторана, приглашение ═════ -->
-<section class="fin night" aria-label="Приглашение">
-  <div class="wrap">
-    <img class="fin__mark" src="../img/mark-light.png" width="288" height="288" alt="" loading="lazy" decoding="async">
-    <p class="fin__say" data-when="winter">Ужин, музыка, караоке. Приходите</p>
-    <p class="fin__say" data-when="summer">Днём бассейн, вечером ужин и&nbsp;музыка. Приходите</p>
-    <div class="fin__act">
-      <a class="btn" href="#bron" data-book="table" data-when="winter" data-own="fin-w">Забронировать стол</a>
-      <a class="btn" href="#bron" data-book="lounger" data-when="summer" data-own="fin-s">Забронировать шезлонг</a>
-      <a class="fin__tel" href="tel:+79064283656">+7&nbsp;(906)&nbsp;428-36-56</a>
     </div>
   </div>
 </section>
@@ -1701,14 +1564,13 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
           <h3>Мы&nbsp;в&nbsp;соцсетях</h3>
           <ul class="ftr__inline">
             <li><a href="https://vk.com/poolcaferostov" target="_blank" rel="noopener">ВКонтакте</a></li>
-            <li><a href="https://t.me/St_Tropezz213" target="_blank" rel="noopener"><span class="nb">Telegram-канал</span></a></li>
             <li><a href="https://www.instagram.com/st.tropez.poolcafe/" target="_blank" rel="noopener">Instagram* @st.tropez.poolcafe</a></li>
           </ul>
         </div>
       </div>
     </div>
     <div class="ftr__legal">
-      <p>ООО «ДОРАДА», ИНН 6163092270, ОГРН 1086163002804. Оплата: Мир, VISA, MasterCard.</p>
+      <p>ООО «ДОРАДА», ИНН 6163092270, ОГРН 1086163002804. Оплата: Мир и&nbsp;цифровой рубль. <a class="link" href="#" data-stub="Это макет: здесь откроется публичная оферта">Публичная оферта</a>.</p>
       <p>* Принадлежит компании Meta, деятельность которой запрещена в&nbsp;России.</p>
       <p><a href="#" data-stub="Это макет: здесь откроется политика конфиденциальности">Политика конфиденциальности</a></p>
     </div>
@@ -1717,13 +1579,22 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
 </div>
 
 <!-- Телефон: закреплённая панель -->
+
+<dialog class="book" id="book" aria-labelledby="bookH">
+  <button class="book__x" id="bookX" type="button" aria-label="Закрыть">×</button>
+  <h2 class="h2" id="bookH">Забронировать</h2>
+  <p>Позвоните или напишите нам в&nbsp;Max, и&nbsp;мы подтвердим бронь.</p>
+  <div class="book__act">
+    <a class="btn" href="tel:+79064283656">Позвонить</a>
+    <a class="btn" href="https://max.ru/u/f9LHodD0cOLY6bZYK5b7HMwUDsN5VuYbXnABCqWA_l5LHPyPvCZ3Ufo60jg" target="_blank" rel="noopener">Написать в&nbsp;Max</a>
+  </div>
+  <p class="book__tel"><a href="tel:+79064283656">+7&nbsp;(906)&nbsp;428-36-56</a></p>
+</dialog>
+
 <nav class="bar" id="bar" aria-label="Бронь и связь">
-  <a class="btn bar__book" href="#bron" data-book="auto">Забронировать</a>
+  <a class="btn bar__book" href="#" data-book>Забронировать</a>
   <a class="bar__c" href="tel:+79064283656" aria-label="Позвонить"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span class="lbl">Позвонить</span></a>
   <a class="bar__c" href="https://max.ru/u/f9LHodD0cOLY6bZYK5b7HMwUDsN5VuYbXnABCqWA_l5LHPyPvCZ3Ufo60jg" target="_blank" rel="noopener" aria-label="Написать в Max"><span class="txt">Max</span><span class="lbl lbl--max">Max</span><span class="lbl lbl--sub">написать</span></a>
-  <span class="bar__sep" aria-hidden="true"></span>
-  <a class="bar__c bar__c--later" href="https://wa.me/79064283656" target="_blank" rel="noopener" aria-label="WhatsApp, появится на новом сайте"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span class="lbl">WhatsApp</span></a>
-  <a class="bar__c bar__c--later" href="#" data-stub="Telegram появится на новом сайте" aria-label="Telegram, появится на новом сайте"><svg class="ic" aria-hidden="true"><use href="#i-tg"/></svg><span class="lbl">Telegram</span></a>
 </nav>
 
 <!-- Строка-ответ макета: что произойдёт по нажатию на заглушку -->
@@ -1733,8 +1604,6 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
 <nav class="rail" id="rail" aria-label="Связь с рестораном">
   <a href="tel:+79064283656" aria-label="Позвонить"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span class="tip">Позвонить: +7&nbsp;(906)&nbsp;428-36-56</span></a>
   <a href="https://max.ru/u/f9LHodD0cOLY6bZYK5b7HMwUDsN5VuYbXnABCqWA_l5LHPyPvCZ3Ufo60jg" target="_blank" rel="noopener" aria-label="Написать в Max">Max<span class="tip">Написать в&nbsp;Max</span></a>
-  <a href="https://wa.me/79064283656" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span class="tip">WhatsApp&nbsp;— появится на&nbsp;новом сайте</span></a>
-  <a href="#" data-stub="Telegram появится на новом сайте" aria-label="Telegram"><svg class="ic" aria-hidden="true"><use href="#i-tg"/></svg><span class="tip">Telegram&nbsp;— появится на&nbsp;новом сайте</span></a>
 </nav>
 <script>
 (function(){
@@ -1764,7 +1633,7 @@ function paintSeason(){
   var m=$('meta[name="theme-color"]'); if(m) m.setAttribute('content',season()==='summer'?'#08172f':'#0b1330');
 }
 /* блоки, по которым страница держит место при смене сезона: разделы и их части (части идут в списке после своих разделов) */
-var ANCHORS='main > section[id], .frame, .pool__text, .bron__intro, .bron__form, .about, .aqua, .menu__side, .sheet, .allmenu, .music, .kara, .banq__grid, .banq__text, .halls, .ny, .zay, .kids__pic, .kids__body, .rev__side, .rev__main, .cont__main, .cont__side, .fin, .ftr';
+var ANCHORS='main > section[id], .frame, .pool__text, .about, .aqua, .menu__side, .sheet, .allmenu, .music, .kara, .banq__grid, .banq__text, .halls, .ny, .zay, .kids__pic, .kids__body, .rev__side, .rev__main, .cont__main, .cont__side, .fin, .ftr';
 function pickAnchor(list,mid,line){
   var c=null,below=null,above=null,i,e,r;
   /* самый точный блок, который закрывает середину окна */
@@ -1778,8 +1647,6 @@ function pickAnchor(list,mid,line){
   return below||above||c;
 }
 /* бронь стоит рядом с тем, о чём речь: летом сразу после бассейна, зимой после меню */
-function placeBron(){var b=document.getElementById('bron'),a=document.getElementById(season()==='summer'?'bassein':'menu');if(b&&a&&a.nextElementSibling!==b)a.after(b)}
-placeBron();
 function setSeason(s){
   if(s===season()) return;
   var list=$$(ANCHORS),line=hdr.offsetHeight+48,a=null,top=0,nx=null,nxTop=0,i;
@@ -1792,9 +1659,8 @@ function setSeason(s){
       if(sec&&sec!==a) for(i=list.indexOf(a)+1;i<list.length;i++){if(sec.contains(list[i])&&!a.contains(list[i])){nx=list[i];nxTop=shown(nx)?nx.getBoundingClientRect().top:line;break}}
     }
   }
-  root.setAttribute('data-season',s); placeBron(); paintSeason(); fly.sync();
+  root.setAttribute('data-season',s); paintSeason(); fly.sync();
   try{var u=new URL(location.href); if(s==='summer') u.searchParams.set('season','summer'); else u.searchParams.delete('season'); history.replaceState(null,'',u);}catch(e){}
-  onSeason();
   /* возвращаем тот же блок на то же место. Если блока в новом сезоне нет — следующая часть раздела: остаётся на месте,
      если была в кадре, иначе встаёт под шапку. Наверх — только из раздела, которого в новом сезоне нет целиком (бассейн) */
   if(a){
@@ -1824,203 +1690,12 @@ $('.mnav__close').addEventListener('click',function(){nav(false)});
 $$('.mnav a').forEach(function(a){a.addEventListener('click',function(){mnav.hidden=true;burger.setAttribute('aria-expanded','false');document.body.style.overflow=''})});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!mnav.hidden)nav(false)});
 
-/* ответ формы: показываем строку и подводим её в кадр, чтобы она не осталась под закреплённой панелью */
-function showStatus(s){
-  s.classList.remove('is-on'); void s.offsetWidth; s.classList.add('is-on');
-  var r=s.getBoundingClientRect();
-  var low=window.matchMedia('(min-width:900px)').matches?20:90; /* на телефоне внизу закреплённая панель */
-  if(r.top<90||r.bottom>window.innerHeight-low) s.scrollIntoView({behavior:reduce?'auto':'smooth',block:'nearest'});
-}
-/* обязательные поля: имя, телефон, дата и число гостей банкета */
-function bad(inp){
-  var v=inp.value.trim();
-  if(inp.type==='tel') return v.replace(/\D/g,'').length<10;
-  if(inp.name==='guests'){var n=Number(v);$('#bGuestsErr').textContent=n>300?'Проверьте число гостей':'Укажите число гостей, от двух';return !(v&&n>=2&&n<=300&&Math.floor(n)===n)}
-  if(inp.type==='date') return !v||(inp.min&&v<inp.min);
-  return !v;
-}
-function mark(inp){var b=bad(inp);inp.closest('.field').classList.toggle('is-bad',b);inp.setAttribute('aria-invalid',String(b));return b}
-function check(form){
-  var first=null;
-  $$('[data-req]',form).forEach(function(inp){if(mark(inp)&&!first)first=inp});
-  if(first) first.focus();
-  return !first;
-}
-$$('[data-req]').forEach(function(inp){inp.addEventListener('input',function(){if(inp.closest('.field').classList.contains('is-bad'))mark(inp)})});
-
-/* ── Бронь ── */
-/* «сегодня» в макете: зимой вторник, 6 октября 2026; летом вторник, 6 июля 2027 — дни недели совпадают */
-function base(){return season()==='summer'?new Date(2027,6,6):new Date(new Date().setHours(0,0,0,0))}
-function lastDay(){return season()==='summer'?new Date(2027,8,30):new Date(2027,2,31)}
-var WD=['вс','пн','вт','ср','чт','пт','сб'];
-var WDL=['Воскресенье','Понедельник','Вторник','Среда','Четверг','Пятница','Суббота'];
-var MON=['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
-function addDays(d,n){var x=new Date(d.getTime());x.setDate(x.getDate()+n);return x}
-function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
-function fromIso(s){var p=s.split('-');return new Date(+p[0],p[1]-1,+p[2])}
-function guestsWord(n){var a=n%10,b=n%100;return n+NB+(a===1&&b!==11?'гость':(a>=2&&a<=4&&(b<12||b>14)?'гостя':'гостей'))}
-function dayMonth(d){return d.getDate()+NB+MON[d.getMonth()]}
-function longDate(d){return WDL[d.getDay()]+', '+dayMonth(d)}
-function lower(s){return s.charAt(0).toLowerCase()+s.slice(1)}
-function upper(s){return s.charAt(0).toUpperCase()+s.slice(1)}
-function range(from,to){var out=[],m=from;while(m<=to){out.push(('0'+Math.floor(m/60)%24).slice(-2)+':'+('0'+m%60).slice(-2));m+=30}return out}
-function friday(){return iso(addDays(base(),3))} /* пример брони — ближайшая пятница */
-
-var st={place:season()==='summer'?'lounger':'table',date:friday(),time:'19:30',guests:4,touched:false,customDate:false};
-var daysEl=$('#days'),slotsEl=$('#slots'),fTime=$('#fTime'),gOut=$('#gOut'),sumEl=$('#bookSum'),otherDate=$('#otherDate'),dateMsg=$('#dateMsg'),bDate=$('#bDate');
-var hsDate=$('#hsDate'),hsTime=$('#hsTime'),hsGuests=$('#hsGuests');
-
-function firstDay(){return addDays(base(),st.place==='lounger'?1:0)} /* на текущий день шезлонги не бронируются */
-function dayList(){
-  var out=[],i,b=base();
-  if(st.place==='karaoke'){for(i=0;out.length<4&&i<30;i++){var d=addDays(b,i);if(d.getDay()===5||d.getDay()===6)out.push(d)}}
-  else{for(i=0;i<7;i++)out.push(addDays(firstDay(),i))}
-  return out;
-}
-function timeList(){
-  if(st.place==='karaoke') return range(21*60,27*60);
-  return range((season()==='summer'?11:12)*60,23*60);
-}
-function slotList(){
-  var d=fromIso(st.date),k=d.getDate()*3+d.getMonth();
-  var all=st.place==='karaoke'?['21:00','21:30','22:00','22:30','23:00']:['18:00','19:00','19:30','20:00','21:00'];
-  var busy={}; busy[all[k%all.length]]=1; if(d.getDay()===5||d.getDay()===6) busy[all[(k+2)%all.length]]=1;
-  delete busy[st.time]; /* выбранное гостем время не помечаем занятым */
-  return all.map(function(t){return {t:t,busy:!!busy[t]}});
-}
-/* итог одной строкой: «Пятница, 9 октября, 19:30, 4 гостя» */
-function summary(){
-  var parts=[];
-  if(st.place==='karaoke') parts.push('караоке «Монако»');
-  if(st.place==='lounger') parts.push('шезлонг у'+NB+'бассейна');
-  parts.push(lower(longDate(fromIso(st.date))));
-  if(st.place!=='lounger') parts.push(st.time);
-  parts.push(guestsWord(st.guests));
-  return parts.join(', ');
-}
-function setMsg(t){dateMsg.textContent=t;dateMsg.hidden=!t}
-function render(){
-  /* где бронируем */
-  $$('#placeSeg button').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-place')===st.place))});
-  $$('[data-place-text]').forEach(function(p){p.hidden=p.getAttribute('data-place-text')!==st.place});
-  $('#fComment').placeholder=st.place==='lounger'?'Пожелания к месту':'Повод, пожелания к столу';
-  /* даты */
-  var days=dayList(),isos=days.map(iso);
-  if(isos.indexOf(st.date)<0&&!st.customDate) st.date=isos.indexOf(friday())>=0?friday():isos[0];
-  daysEl.setAttribute('data-n',days.length);
-  daysEl.innerHTML=days.map(function(d){return '<button type="button" class="day" data-d="'+iso(d)+'" aria-pressed="'+(iso(d)===st.date)+'" aria-label="'+longDate(d)+'"><small>'+WD[d.getDay()]+'</small><b>'+d.getDate()+'</b></button>'}).join('');
-  otherDate.min=iso(firstDay()); otherDate.max=iso(lastDay());
-  otherDate.value=st.customDate?st.date:'';
-  /* время */
-  var lounger=st.place==='lounger';
-  $('#timeField').hidden=lounger;
-  $('#slotsBox').hidden=lounger;
-  $('#noteSlots').hidden=lounger;
-  var times=timeList(); if(times.indexOf(st.time)<0) st.time=st.place==='karaoke'?'21:00':'19:30';
-  fTime.innerHTML=times.map(function(t){return '<option'+(t===st.time?' selected':'')+'>'+t+'</option>'}).join('');
-  slotsEl.innerHTML=slotList().map(function(s){return '<button type="button" class="chip" data-t="'+s.t+'"'+(s.busy?' disabled aria-label="'+s.t+', занято"':' aria-pressed="'+(s.t===st.time)+'"')+'>'+s.t+'</button>'}).join('');
-  /* гости и итог одной строкой */
-  gOut.textContent=guestsWord(st.guests);
-  sumEl.textContent=upper(summary());
-  /* панель брони на первом экране показывает то же, что форма */
-  var hd=[],i; for(i=0;i<16;i++)hd.push(addDays(firstDay(),i));
-  if(hd.map(iso).indexOf(st.date)<0) hd.push(fromIso(st.date));
-  hsDate.innerHTML=hd.map(function(x){return '<option value="'+iso(x)+'"'+(iso(x)===st.date?' selected':'')+'>'+upper(WD[x.getDay()])+', '+dayMonth(x)+'</option>'}).join('');
-  hsTime.innerHTML=range((season()==='summer'?11:12)*60,23*60).map(function(t){return '<option'+(t===st.time?' selected':'')+'>'+t+'</option>'}).join('');
-  var g=[];for(i=1;i<=20;i++)g.push('<option value="'+i+'"'+(i===st.guests?' selected':'')+'>'+guestsWord(i)+'</option>');
-  hsGuests.innerHTML=g.join('');
-  $('#bookStatus').classList.remove('is-on');
-}
-/* кнопки «Забронировать…» по странице. Кнопка закреплённой панели («auto») не трогает выбор гостя:
-   место по сезону она ставит, только пока форму не трогали */
-function setPlace(p){
-  if(p==='auto'){ if(st.touched) return; p=season()==='summer'?'lounger':'table'; }
-  else st.touched=true;
-  if(p==='lounger'&&season()!=='summer') p='table';
-  if(st.place!==p){st.place=p;fitDate()}
-  render();
-}
-/* место сменили — дата гостя остаётся, если она этому месту подходит. Если нет (караоке — только пятница и суббота,
-   шезлонг — не на сегодня), ставим ближайший подходящий день и говорим об этом строкой под датами */
-function fitDate(){
-  var d=fromIso(st.date),t='',i;
-  setMsg('');
-  if(st.date<iso(firstDay())){d=firstDay();if(st.place==='lounger')t='На'+NB+'текущий день шезлонги не'+NB+'бронируются'}
-  if(st.date>iso(lastDay())) d=lastDay();
-  if(st.place==='karaoke'&&d.getDay()!==5&&d.getDay()!==6){
-    t='Караоке работает в'+NB+'пятницу и'+NB+'субботу';
-    for(i=1;i<7;i++){var x=addDays(d,i);if(x.getDay()===5||x.getDay()===6){d=x;break}}
-    if(iso(d)>iso(lastDay())) for(i=1;i<7;i++){var z=addDays(lastDay(),-i);if(z.getDay()===5||z.getDay()===6){d=z;break}}
-  }
-  if(iso(d)!==st.date){st.date=iso(d);if(t)setMsg(t+NB+'— поставили '+(st.place==='karaoke'?(d.getDay()===5?'пятницу, ':'субботу, '):'')+dayMonth(d)+'.')}
-  st.customDate=dayList().map(iso).indexOf(st.date)<0;
-}
-function onSeason(){
-  /* если гость выбирал шезлонг, а потом сходил в зиму и обратно, летом снова предлагаем шезлонг */
-  var sm=season()==='summer'; if(!sm&&st.place==='lounger') st.back=true;
-  if(!st.touched||st.place==='lounger'||(sm&&st.back)) st.place=sm?'lounger':'table';
-  if(sm) st.back=false;
-  /* у каждого сезона свои даты: пример брони — пятница этой недели */
-  st.customDate=false; st.date=friday(); setMsg('');
-  bDate.min=iso(base()); if(bDate.value&&bDate.value<bDate.min) bDate.value='';
-  /* новогодний повод есть только в зимнем режиме */
-  var ny=$('#bOccNy'),summer=season()==='summer'; ny.hidden=summer; ny.disabled=summer; if(summer&&$('#bOcc').value===ny.value) $('#bOcc').selectedIndex=0;
-  render();
-}
-/* «Другая дата»: караоке — только пятница и суббота, шезлонг — не на сегодня, всё — в пределах сезона */
-function pickDate(v){
-  var d=fromIso(v),t='';
-  if(st.place==='lounger'&&v===iso(base())) t='На текущий день шезлонги не бронируются.';
-  else if(v<iso(firstDay())) t='Эта дата уже прошла.';
-  else if(v>iso(lastDay())) t='Выберите дату не позже '+dayMonth(lastDay())+'.';
-  else if(st.place==='karaoke'&&d.getDay()!==5&&d.getDay()!==6) t='Караоке работает в пятницу и субботу.';
-  if(t){setMsg(t);otherDate.value=st.customDate?st.date:'';return false}
-  setMsg(''); st.date=v; st.customDate=dayList().map(iso).indexOf(v)<0; st.touched=true; render(); return true;
-}
-
-$('#placeSeg').addEventListener('click',function(e){var b=e.target.closest('button');if(b)setPlace(b.getAttribute('data-place'))});
-daysEl.addEventListener('click',function(e){var b=e.target.closest('.day');if(b){st.date=b.getAttribute('data-d');st.customDate=false;st.touched=true;setMsg('');render()}});
-otherDate.addEventListener('change',function(){if(otherDate.value)pickDate(otherDate.value)});
-fTime.addEventListener('change',function(){st.time=fTime.value;st.touched=true;render()});
-slotsEl.addEventListener('click',function(e){var b=e.target.closest('.chip');if(b&&!b.disabled){st.time=b.getAttribute('data-t');st.touched=true;render()}});
-$('#gMinus').addEventListener('click',function(){st.guests=Math.max(1,st.guests-1);st.touched=true;render()});
-$('#gPlus').addEventListener('click',function(){st.guests=Math.min(20,st.guests+1);st.touched=true;render()});
-/* панель первого экрана: дата не в пятницу и не в субботу означает стол в ресторане, а не караоке */
-hsDate.addEventListener('change',function(){var d=fromIso(hsDate.value);if(st.place==='karaoke'&&d.getDay()!==5&&d.getDay()!==6)st.place='table';st.date=hsDate.value;st.customDate=dayList().map(iso).indexOf(st.date)<0;setMsg('');render()});
-hsTime.addEventListener('change',function(){st.time=hsTime.value;render()});
-hsGuests.addEventListener('change',function(){st.guests=+hsGuests.value;render()});
-$$('[data-book]').forEach(function(a){a.addEventListener('click',function(){setPlace(a.getAttribute('data-book'))})});
-$('#strip').addEventListener('submit',function(e){e.preventDefault();$('#bron').scrollIntoView({behavior:reduce?'auto':'smooth'})});
-/* ответ формы — тот текст, который увидит гость; ниже мелко: это макет */
-$('#bookForm').addEventListener('submit',function(e){
-  e.preventDefault();
-  var f=e.target; if(!check(f)){$('#bookStatus').classList.remove('is-on');return}
-  $('#bookStatusMain').textContent=f.elements.name.value.trim()+', заявка принята: '+summary()+'. Администратор свяжется с'+NB+'вами, чтобы подтвердить бронь.';
-  showStatus($('#bookStatus'));
-});
-onSeason();
-
-/* ── Новогодние корпоративы: восемь дат из записи ресторана ── */
-(function(){
-  var box=$('#nyDays'),go=$('#nyGo'),dates=[17,18,19,20,24,25,26,27],h='';
-  dates.forEach(function(d){var x=new Date(2026,11,d);h+='<button type="button" class="day" data-ny="'+d+'" aria-pressed="false" aria-label="'+longDate(x)+'"><small>'+WD[x.getDay()]+'</small><b>'+d+'</b></button>'});
-  box.innerHTML=h;
-  function fill(){$('#bOcc').value='Новогодний корпоратив'}
-  box.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
-    $$('button',box).forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});
-    bDate.value='2026-12-'+b.getAttribute('data-ny'); if(bDate.closest('.field').classList.contains('is-bad'))mark(bDate); fill(); $('#banqStatus').classList.remove('is-on');
-    go.textContent='Оставить заявку на'+NB+b.getAttribute('data-ny')+NB+'декабря';
-  });
-  go.addEventListener('click',fill);
-})();
-/* ответ «заявка принята» гаснет, как только в форме что-то меняют */
-['input','change'].forEach(function(ev){$('#banqForm').addEventListener(ev,function(){$('#banqStatus').classList.remove('is-on')})});
-$('#banqForm').addEventListener('submit',function(e){
-  e.preventDefault();
-  var f=e.target; if(!check(f)){$('#banqStatus').classList.remove('is-on');return}
-  $('#banqStatusMain').textContent=f.elements.name.value.trim()+', заявка принята: '+dayMonth(fromIso(bDate.value))+', '+lower($('#bOcc').value)+', '+guestsWord(+f.elements.guests.value)+'. Администратор свяжется с'+NB+'вами, чтобы обсудить детали.';
-  showStatus($('#banqStatus'));
-});
+/* ── Кнопки «Забронировать»: бронь по времени не нужна, гость звонит или пишет в Max ── */
+var dlg=$('#book');
+function openBook(e){if(e)e.preventDefault();if(dlg.showModal){dlg.showModal();$('#book .btn').focus()}else{dlg.setAttribute('open','')}}
+$$('[data-book]').forEach(function(a){a.addEventListener('click',openBook)});
+$('#bookX').addEventListener('click',function(){dlg.close()});
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
 
 /* ── Закреплённая панель: пока в кадре есть своя кнопка брони или заявки, в панели остаётся только связь —
       без второй такой же кнопки рядом. Первый экран и блок брони считаются целиком: между ними панель не мигает ── */
@@ -2029,7 +1704,7 @@ function any(o){for(var k in o)if(o[k])return true;return false}
 function paintBar(){bar.classList.toggle('bar--hero',(any(zone)||any(own))&&!bar.classList.contains('bar--flow'))}
 if('IntersectionObserver' in window){
   var zio=new IntersectionObserver(function(en){en.forEach(function(x){zone[x.target.id]=x.isIntersecting});paintBar()},{rootMargin:'-30% 0px -80px 0px'});
-  zio.observe($('#top')); zio.observe($('#bron'));
+  zio.observe($('#top'));
   var oio=new IntersectionObserver(function(en){en.forEach(function(x){own[x.target.getAttribute('data-own')]=x.isIntersecting});paintBar()},{rootMargin:'-60px 0px -76px 0px'});
   $$('[data-own]').forEach(function(e){oio.observe(e)});
 }
@@ -2038,7 +1713,7 @@ if('MutationObserver' in window){
   new MutationObserver(function(){if(bar.style.position&&bar.style.position!=='fixed'){bar.classList.add('bar--flow');bar.classList.remove('bar--hero')}}).observe(bar,{attributes:true,attributeFilter:['style']});
   new MutationObserver(function(){if(rail.style.position&&rail.style.position!=='fixed'){rail.classList.add('rail--flow')}}).observe(rail,{attributes:true,attributeFilter:['style']});
   /* то же с колонками, которые едут вместе с формой: без «липкого» положения отступ сверху им не нужен */
-  $$('.bron__intro,.rev__side,.zay__h').forEach(function(e){new MutationObserver(function(){if(e.style.position&&e.style.position!=='sticky')e.style.top='auto'}).observe(e,{attributes:true,attributeFilter:['style']})});
+  $$('.rev__side').forEach(function(e){new MutationObserver(function(){if(e.style.position&&e.style.position!=='sticky')e.style.top='auto'}).observe(e,{attributes:true,attributeFilter:['style']})});
 }
 
 /* ── Лето: пролёт камеры по прокрутке ──
@@ -2106,115 +1781,25 @@ var fly=(function(){
 })();
 })();
 </script>
-<!-- ═════ Демо Saletta: как заявка с сайта попадает администратору ═════ -->
-<style>
-.sal-fab{position:fixed;left:16px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:61;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px 0 12px;border-radius:999px;border:1px solid rgba(244,236,220,.3);background:rgba(7,13,34,.92);color:#f4ecdc;font:500 14px/1 var(--sans);cursor:pointer;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
-.sal-fab i{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 6px;border-radius:99px;background:var(--accent);color:#1a1405;font:600 12px/1 var(--sans);font-style:normal}
-.sal-fab i:empty{display:none}
-.sal-fab::before{content:"";width:8px;height:8px;border-radius:50%;background:#e9b65c}
-@media (min-width:900px){.sal-fab{bottom:24px;left:24px}}
-.sal{position:fixed;inset:0;z-index:90;display:none}
-.sal.is-on{display:block}
-.sal__bg{position:absolute;inset:0;background:rgba(3,7,20,.55)}
-.sal__box{position:absolute;right:0;top:0;bottom:0;width:min(440px,100%);background:#f6f1e6;color:#1d2a4d;display:flex;flex-direction:column;box-shadow:-20px 0 60px rgba(2,6,20,.4);font-family:var(--sans)}
-.sal__head{padding:20px 22px 14px;border-bottom:1px solid #d7cfbd;display:flex;align-items:flex-start;gap:12px}
-.sal__head h2{font:600 26px/1.1 var(--serif);color:#1f3a7a}
-.sal__head p{margin-top:4px;font-size:14px;color:#6b7390}
-.sal__x{margin-left:auto;width:40px;height:40px;border-radius:50%;border:1px solid #c9c0ab;background:transparent;color:#1d2a4d;font-size:20px;cursor:pointer}
-.sal__list{flex:1;overflow:auto;padding:14px 22px 22px;display:grid;gap:12px;align-content:start}
-.sal__empty{padding:28px 0;color:#6b7390;font-size:15px;line-height:1.5}
-.sal__card{background:#fffdf7;border:1px solid #d7cfbd;border-radius:14px;padding:14px 16px}
-.sal__card b{display:block;font:600 22px/1.15 var(--serif);color:#1f3a7a}
-.sal__card small{display:block;margin-top:4px;font-size:14px;color:#6b7390}
-.sal__card p{margin-top:8px;font-size:15px;line-height:1.4}
-.sal__st{display:inline-block;margin-top:8px;padding:4px 10px;border-radius:99px;font-size:13px;font-weight:500;background:#ece3c8;color:#6b4c0a}
-.sal__st--ok{background:#dcebd5;color:#25531c}.sal__st--no{background:#f2d9d4;color:#8a2a1c}.sal__st--came{background:#d8e2f4;color:#1f3a7a}
-.sal__act{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.sal__act button{min-height:40px;padding:0 16px;border-radius:99px;border:1px solid #1f3a7a;background:#1f3a7a;color:#fff;font:500 14px/1 var(--sans);cursor:pointer}
-.sal__act button.sal-g{background:transparent;color:#1f3a7a}
-.sal__foot{padding:12px 22px calc(14px + env(safe-area-inset-bottom));border-top:1px solid #d7cfbd;font-size:13px;line-height:1.45;color:#6b7390}
-.sal__foot button{border:0;background:none;color:#1f3a7a;text-decoration:underline;font:inherit;cursor:pointer;padding:0}
-.sal-rcpt{margin-top:14px;padding:14px 16px;border:1px solid rgba(233,182,92,.5);border-radius:14px;background:rgba(233,182,92,.08);font-size:16px;line-height:1.5;max-width:56ch}
-.sal-rcpt b{font-weight:500;color:#f1c981}
-.sal-rcpt--ok b{color:#9ad88a}.sal-rcpt--no b{color:#f0a89b}
-.sal-rcpt button{display:block;margin-top:8px;border:0;background:none;padding:0;color:var(--accent-text);text-decoration:underline;text-underline-offset:4px;font:inherit;cursor:pointer}
-body.sal-only .sal-fab{display:none}
-</style>
-<button class="sal-fab" id="salFab" type="button" aria-label="Открыть экран администратора Saletta">Администратор <i id="salCnt"></i></button>
-<div class="sal" id="sal" role="dialog" aria-modal="true" aria-labelledby="salH">
-  <div class="sal__bg" data-sal-close></div>
-  <div class="sal__box">
-    <div class="sal__head"><div><h2 id="salH">Saletta</h2><p>Экран администратора. St.&nbsp;Tropez, брони с&nbsp;сайта</p></div><button class="sal__x" type="button" aria-label="Закрыть" data-sal-close>×</button></div>
-    <div class="sal__list" id="salList"></div>
-    <div class="sal__foot">Демо: заявки хранятся только в&nbsp;этом браузере. Откройте страницу с&nbsp;<b>?admin=1</b> во втором окне, и&nbsp;экран администратора будет рядом с&nbsp;сайтом. <button type="button" id="salClear">Очистить заявки</button></div>
-  </div>
-</div>
-<script>
-(function(){
-'use strict';
-var KEY='stz_saletta_demo',$=function(s,c){return (c||document).querySelector(s)};
-function load(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}}
-function save(a){try{localStorage.setItem(KEY,JSON.stringify(a))}catch(e){}}
-function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-var ST={new:'Новая, ждёт подтверждения',ok:'Подтверждена',no:'Отклонена',came:'Гости пришли'};
-var panel=$('#sal'),list=$('#salList'),cnt=$('#salCnt'),lastId=null,rc=null;
-function render(){
-  var a=load(),n=a.filter(function(b){return b.status==='new'}).length;
-  cnt.textContent=n?String(n):'';
-  list.innerHTML=a.length?a.slice().reverse().map(function(b){
-    var acts=b.status==='new'?'<button data-op="ok" data-id="'+b.id+'" type="button">Подтвердить</button><button class="sal-g" data-op="no" data-id="'+b.id+'" type="button">Отклонить</button>':(b.status==='ok'?'<button data-op="came" data-id="'+b.id+'" type="button">Гости пришли</button>':'');
-    return '<article class="sal__card"><b>'+esc(b.name)+'</b><small>'+esc(b.tel)+' · № '+b.id+'</small><p>'+esc(b.text)+'</p><span class="sal__st sal__st--'+b.status+'">'+ST[b.status]+'</span>'+(acts?'<div class="sal__act">'+acts+'</div>':'')+'</article>'
-  }).join(''):'<p class="sal__empty">Заявок пока нет. Оставьте бронь на сайте&nbsp;— она сразу появится здесь, и&nbsp;администратор подтвердит её в&nbsp;одно касание.</p>';
-  paintRcpt();
-}
-function open(){panel.classList.add('is-on');render()}
-function close(){panel.classList.remove('is-on')}
-$('#salFab').addEventListener('click',open);
-panel.addEventListener('click',function(e){
-  if(e.target.closest('[data-sal-close]')){close();return}
-  var b=e.target.closest('button[data-op]');if(!b)return;
-  var a=load(),id=+b.getAttribute('data-id');
-  a.forEach(function(x){if(x.id===id)x.status=b.getAttribute('data-op')});save(a);render();
-});
-$('#salClear').addEventListener('click',function(){save([]);lastId=null;if(rc)rc.remove();rc=null;render()});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
-window.addEventListener('storage',function(e){if(e.key===KEY)render()});
-setInterval(function(){render()},1500);
-/* ответ гостю: статус брони, как его видит гость */
-function paintRcpt(){
-  if(!rc||lastId==null)return;
-  var b=load().filter(function(x){return x.id===lastId})[0];if(!b)return;
-  var t={new:'<b>Ждёт подтверждения.</b> Администратор уже видит заявку в Saletta.',ok:'<b>Бронь подтверждена.</b> Ждём вас в ресторане.',no:'<b>Ресторан не смог подтвердить бронь.</b> Позвоните нам, подберём другое время.',came:'<b>Вы в ресторане.</b> Приятного вечера.'}[b.status];
-  rc.className='sal-rcpt'+(b.status==='ok'||b.status==='came'?' sal-rcpt--ok':b.status==='no'?' sal-rcpt--no':'');
-  rc.innerHTML='Бронь № '+b.id+'. '+t+'<button type="button" data-open-sal>Посмотреть, как это видит администратор</button>';
-}
-document.addEventListener('click',function(e){if(e.target.closest('[data-open-sal]'))open()});
-function created(kind,form,statusId,text){
-  var f=form,name=f.elements.name.value.trim(),tel=f.elements.tel.value.trim();
-  var a=load(),id=1040+a.length+1;
-  a.push({id:id,kind:kind,name:name,tel:tel,text:text,status:'new',ts:Date.now()});save(a);lastId=id;
-  var st=$('#'+statusId);if(rc)rc.remove();
-  rc=document.createElement('div');st.parentNode.insertBefore(rc,st.nextSibling);
-  render();
-}
-document.addEventListener('submit',function(e){
-  var f=e.target;
-  setTimeout(function(){
-    if(f.id==='bookForm'&&$('#bookStatus').classList.contains('is-on'))created('table',f,'bookStatus',$('#bookStatusMain').textContent.replace(/^[^,]*,\s*заявка принята:\s*/,'').replace(/\.\s*Администратор.*$/,''));
-    if(f.id==='banqForm'&&$('#banqStatus').classList.contains('is-on'))created('banq',f,'banqStatus','Банкет: '+$('#banqStatusMain').textContent.replace(/^[^,]*,\s*заявка принята:\s*/,'').replace(/\.\s*Администратор.*$/,''));
-  },0);
-});
-if(/[?&]admin=1/.test(location.search)){document.body.classList.add('sal-only');open()}
-render();
-})();
-</script>
-
 <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <style>
 html,html[data-font],html .sheet{--serif:'Raleway',sans-serif;--sans:'Raleway',sans-serif;--print:'Raleway',sans-serif;--k:.95;--h1m:.93;--h1d:.99;--w-xl:500;--w-l:500;--w-m:600;--w-s:600;--w-it:500;--lh:1.05;--ls-xl:-.02em;--ls-l:-.012em;--ls-m:-.004em}
 body{font-variant-numeric:lining-nums}
 html[data-season="winter"] .hero__text{text-shadow:0 1px 18px rgba(5,10,30,.9),0 0 3px rgba(5,10,30,.6)}
-html:not(.past-hero) #salFab{visibility:hidden}
+
+/* правки по замечаниям Жени, 22.12 */
+.frame__line--sm{font-size:calc(24px*var(--k))}
+@media(min-width:900px){.frame__line--sm{font-size:calc(34px*var(--k))}}
+.aqua__pics--one{grid-template-columns:minmax(0,1fr);max-width:420px}
+.aqua__pics--one .pic{aspect-ratio:4/5}
+.kids__act{margin-top:20px}
+.rev__h{margin-bottom:12px}
+.book{width:min(460px,calc(100vw - 32px));padding:36px 28px 30px;border:1px solid rgba(244,236,220,.25);background:#0e1633;color:#f4ecdc;text-align:center}
+.book::backdrop{background:rgba(3,7,20,.7)}
+.book .h2{margin:0 0 12px}
+.book__act{display:grid;gap:10px;margin-top:22px}
+.book__tel{margin-top:18px}
+.book__x{position:absolute;right:8px;top:6px;width:44px;height:44px;border:0;background:none;color:inherit;font-size:28px;cursor:pointer}
 .partners{text-align:center}.partners .lead{margin-top:14px}
 .partners__act{display:flex;flex-wrap:wrap;gap:24px;justify-content:center;align-items:center;margin-top:28px}
 
