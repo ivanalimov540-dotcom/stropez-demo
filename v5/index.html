@@ -1317,7 +1317,10 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
 <!-- ═════ Бронь ═════ -->
 <!-- ═════ Выходные: живая музыка и караоке ═════ -->
 <section class="night weekend" id="vyhodnye" aria-label="Караоке «Монако»">
-  <figure class="frame" data-when="summer">
+  <figure class="frame">
+    <div class="frame__pic frame__pic--kara" data-when="winter">
+      <img src="../img/karaoke.jpg" width="885" height="1280" alt="Вывеска MONACO караоке, блестящая звезда и гирлянда тёплых ламп" loading="lazy" decoding="async">
+    </div>
     <div class="frame__pic" data-when="summer">
       <picture>
         <source media="(min-width:900px)" srcset="../img/pool-night-wide.jpg" width="2120" height="1060">
@@ -1325,7 +1328,7 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
       </picture>
     </div>
     <div class="wrap">
-      <h2 class="frame__line" id="wkH"><span data-when="summer">Вечером&nbsp;— ужин и&nbsp;живая музыка на&nbsp;летней площадке</span></h2>
+      <h2 class="frame__line" id="wkH"><span data-when="winter">Караоке «Монако»</span><span data-when="summer">Вечером&nbsp;— ужин и&nbsp;живая музыка на&nbsp;летней площадке</span></h2>
     </div>
   </figure>
   <div class="wrap g kara" id="karaoke">
@@ -1821,6 +1824,7 @@ html[data-season="winter"] .hero__text{text-shadow:0 1px 18px rgba(5,10,30,.9),0
 @media(max-width:899px){.hdr__logo img{height:38px;width:38px}}
 @media(min-width:900px){.hdr__logo img{height:52px;width:52px}.ftr__logo{width:120px}.sheet__logo--star{width:72px!important;height:72px}}
 .weekend{display:flow-root}
+.frame__pic--kara img{object-position:50% 24%}
 .kara__logo{width:min(320px,80%);height:auto}
 .kara__pic img{object-position:78% 50%!important}
 /* видео в банкетах: узкий экран показывает вертикальный ролик, широкий горизонтальный */
