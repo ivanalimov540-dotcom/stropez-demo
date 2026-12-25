@@ -13,7 +13,7 @@
 <title>St.&nbsp;Tropez — ресторан морской кухни в Ростове-на-Дону — макет главной</title>
 <meta name="description" content="Ресторан морской кухни St.&nbsp;Tropez в Ростове-на-Дону: бронь стола, меню с ценами, караоке «Монако», банкеты, детский клуб. Летом — открытый бассейн.">
 <meta name="theme-color" content="#0b1330">
-<link rel="icon" href="../img/icon.png">
+<link rel="icon" href="../img/icon-star.png">
 <script>
 /* сезон и вариант шрифта читаем до отрисовки: ?season=summer открывает лето, ?font=2 и ?font=3 — другие гарнитуры */
 (function(){var q=new URLSearchParams(location.search),s=q.get('season'),f=q.get('font'),r=document.documentElement;r.setAttribute('data-season',s==='summer'?'summer':'winter');r.setAttribute('data-font',f==='2'||f==='3'?f:'1');
@@ -1093,7 +1093,7 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
 
 <header class="hdr" id="hdr">
   <a class="hdr__logo" href="#top" aria-label="St.&nbsp;Tropez, в начало страницы">
-    <img src="../img/logo-h-light.png" width="640" height="131" alt="St.&nbsp;Tropez pool cafe">
+    <img src="../img/star-light.png" width="512" height="512" alt="St.&nbsp;Tropez">
   </a>
   <nav class="hdr__nav" aria-label="Меню сайта">
     <a href="#menu">Меню</a>
@@ -1108,7 +1108,7 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
 
 <div class="mnav" id="mnav" hidden>
   <div class="mnav__top">
-    <img src="../img/logo-h-light.png" width="640" height="131" alt="St.&nbsp;Tropez pool cafe">
+    <img src="../img/star-light.png" width="512" height="512" alt="St.&nbsp;Tropez">
     <button class="mnav__close" type="button" aria-label="Закрыть меню"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
   </div>
   <ul>
@@ -1284,7 +1284,7 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
     <article class="sheet sheet--sm tsheet" aria-labelledby="tsH">
       <header class="sheet__head">
         <h3 class="sheet__title" id="tsH">Бассейн</h3>
-        <img class="sheet__logo" src="../img/logo-ink.png" width="720" height="172" alt="St.&nbsp;Tropez pool cafe" loading="lazy" decoding="async">
+        <img class="sheet__logo sheet__logo--star" src="../img/star-ink.png" width="512" height="512" alt="St.&nbsp;Tropez" loading="lazy" decoding="async">
         <p class="sheet__sub">В&nbsp;тариф входит полотенце, раздевалка и&nbsp;шезлонг</p>
       </header>
       <div class="tar" role="table" aria-label="Тарифы бассейна">
@@ -1336,13 +1336,14 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
   </figure>
   <div class="wrap g kara" id="karaoke">
     <div class="kara__body">
+      <img class="kara__logo" src="../img/monaco-logo.png" width="1000" height="224" alt="Monaco, караоке" loading="lazy" decoding="async">
       <p class="kara__star">Караоке до&nbsp;5&nbsp;утра</p>
       <dl class="facts-dl facts-dl--w">
         <div><dt>Режим работы</dt><dd>пятница и&nbsp;суббота, 21:00–05:00</dd></div>
       </dl>
       <a class="btn" href="#" data-book data-own="kara">Забронировать</a>
     </div>
-    <figure class="kara__pic"><div class="pic"><img src="../img/karaoke.jpg" width="885" height="1280" alt="Вывеска MONACO караоке, блестящая звезда и гирлянда тёплых ламп" loading="lazy" decoding="async"></div></figure>
+    <figure class="kara__pic"><div class="pic"><img src="../img/monaco-mic.jpg" width="1600" height="1200" alt="Винтажный микрофон на чёрном фоне" loading="lazy" decoding="async"></div></figure>
   </div>
 
 </section>
@@ -1350,11 +1351,8 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
 <!-- ═════ Банкеты и корпоративы ═════ -->
 <section class="banq" id="bankety" aria-labelledby="banqH">
   <figure class="frame">
-    <div class="frame__pic" data-when="winter">
-      <picture>
-        <source media="(min-width:900px)" srcset="../img/banquet-hall-wide.jpg" width="2100" height="1050">
-        <img src="../img/banquet-hall-tall.jpg" width="1200" height="960" alt="Зал ресторана: длинный стол под белой скатертью, зелёные стены, кирпич, высокие окна в осенний сад" loading="lazy" decoding="async">
-      </picture>
+    <div class="frame__pic frame__pic--video" data-when="winter">
+      <video class="bvid" id="bvid" muted loop playsinline preload="none" poster="../img/banq-poster-w.jpg" data-poster-m="../img/banq-poster-m.jpg" data-wide="../img/banq-wide.mp4" data-tall="../img/banq-tall.mp4" aria-label="Банкетный зал ресторана с цветочным декором и накрытыми столами"></video>
     </div>
     <div class="frame__pic" data-when="summer">
       <picture>
@@ -1535,7 +1533,7 @@ html.barweb .bar--hero .bar__c .lbl--sub{display:none}
 <footer class="ftr night">
   <div class="wrap">
     <div class="ftr__top">
-      <img class="ftr__logo" src="../img/logo-light.png" width="420" height="342" alt="St.&nbsp;Tropez pool cafe" loading="lazy" decoding="async">
+      <img class="ftr__logo" src="../img/star-light.png" width="512" height="512" alt="St.&nbsp;Tropez" loading="lazy" decoding="async">
       <div class="ftr__cols">
         <div>
           <h3>Адрес и&nbsp;часы</h3>
@@ -1697,6 +1695,27 @@ $$('[data-book]').forEach(function(a){a.addEventListener('click',openBook)});
 $('#bookX').addEventListener('click',function(){dlg.close()});
 dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
 
+
+/* ── Видео банкетов: грузим, только когда блок подъезжает к экрану; на узком экране берём вертикальный ролик ── */
+(function(){
+  var v=$('#bvid'); if(!v) return;
+  var narrow=window.matchMedia('(max-width:899px)');
+  var saver=navigator.connection&&navigator.connection.saveData;
+  function pick(){
+    var src=narrow.matches?v.getAttribute('data-tall'):v.getAttribute('data-wide');
+    if(narrow.matches) v.poster=v.getAttribute('data-poster-m');
+    if(v.getAttribute('data-src')!==src){v.setAttribute('data-src',src);v.src=src;v.load()}
+  }
+  if(narrow.matches) v.poster=v.getAttribute('data-poster-m');
+  if(reduce||saver||!('IntersectionObserver' in window)) return; /* без движения: остаётся кадр-заставка */
+  new IntersectionObserver(function(en){
+    en.forEach(function(x){
+      if(x.isIntersecting){pick();var pr=v.play();if(pr&&pr.catch)pr.catch(function(){})}
+      else v.pause();
+    });
+  },{rootMargin:'200px 0px'}).observe(v);
+})();
+
 /* ── Закреплённая панель: пока в кадре есть своя кнопка брони или заявки, в панели остаётся только связь —
       без второй такой же кнопки рядом. Первый экран и блок брони считаются целиком: между ними панель не мигает ── */
 var bar=$('#bar'),rail=$('#rail'),zone={},own={};
@@ -1800,6 +1819,19 @@ html[data-season="winter"] .hero__text{text-shadow:0 1px 18px rgba(5,10,30,.9),0
 .book__act{display:grid;gap:10px;margin-top:22px}
 .book__tel{margin-top:18px}
 .book__x{position:absolute;right:8px;top:6px;width:44px;height:44px;border:0;background:none;color:inherit;font-size:28px;cursor:pointer}
+/* новый знак: только звезда */
+.hdr__logo img,.mnav__top img{height:44px;width:44px}
+.ftr__logo{width:96px}
+.sheet__logo--star{width:56px!important;height:56px;margin:0!important}
+.mtop img{width:48px!important;height:48px!important}
+@media(max-width:899px){.hdr__logo img{height:38px;width:38px}}
+@media(min-width:900px){.hdr__logo img{height:52px;width:52px}.ftr__logo{width:120px}.sheet__logo--star{width:72px!important;height:72px}}
+.kara__logo{width:min(320px,80%);height:auto}
+.kara__pic img{object-position:78% 50%!important}
+/* видео в банкетах: узкий экран показывает вертикальный ролик, широкий горизонтальный */
+.frame__pic--video{aspect-ratio:4/5}
+.bvid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:#05081a}
+@media(min-width:900px){.frame__pic--video{aspect-ratio:auto}}
 .partners{text-align:center}.partners .lead{margin-top:14px}
 .partners__act{display:flex;flex-wrap:wrap;gap:24px;justify-content:center;align-items:center;margin-top:28px}
 
